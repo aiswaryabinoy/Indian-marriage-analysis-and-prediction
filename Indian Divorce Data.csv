@@ -1,0 +1,1190 @@
+MDuration ,AatMarriage,MaType,Education_Level,Income_Level,Religion,MaLoc,Family_Involvement,NChildren,Divorce_Status,Income_Level_transformed
+39,29,Love,Secondary,113464,Hindu,Rural,Moderate,2,No,7934.827198
+29,34,Arranged,No Education,18682,Jain,Rural,Moderate,0,Yes,2063.654208
+15,34,Love,No Education,159455,Muslim,Urban,Moderate,4,Yes,10229.27695
+8,27,Arranged,Postgraduate,63160,Jain,Urban,High,1,Yes,5124.150302
+21,34,Love,Secondary,28666,Jain,Urban,High,1,Yes,2841.105294
+39,32,Arranged,Graduate,63817,Hindu,Rural,Moderate,1,No,5163.888857
+19,29,Arranged,Secondary,96198,Christian,Rural,Moderate,0,No,7014.920321
+23,33,Arranged,Postgraduate,170714,Jain,Urban,High,3,No,10763.70851
+11,25,Arranged,No Education,46830,Other,Urban,High,2,Yes,4098.578391
+11,34,Arranged,Postgraduate,15234,Jain,Rural,High,0,Yes,1771.983528
+24,22,Arranged,Primary,62616,Christian,Rural,Moderate,1,No,5091.16713
+36,33,Love,Primary,14221,Hindu,Urban,Low,0,No,1683.214738
+24,23,Arranged,Graduate,147482,Christian,Rural,Low,0,No,9650.325783
+3,25,Love,Postgraduate,197485,Hindu,Urban,Low,0,Yes,12000.05764
+22,29,Love,Graduate,6051,Muslim,Urban,Low,3,No,888.9347401
+2,32,Love,Graduate,115529,Hindu,Urban,Moderate,4,No,8042.374855
+24,26,Love,Primary,81918,Muslim,Rural,Low,2,No,6221.986318
+30,30,Love,Graduate,83116,Muslim,Rural,High,3,No,6289.78526
+38,32,Arranged,Primary,127226,Hindu,Rural,High,3,Yes,8642.687103
+2,27,Arranged,No Education,192635,Other,Rural,Low,4,No,11779.39513
+21,33,Arranged,Postgraduate,49757,Sikh,Urban,High,3,Yes,4288.348981
+33,24,Love,Graduate,126008,Hindu,Rural,Moderate,0,No,8580.851155
+12,34,Arranged,Primary,187329,Jain,Urban,Low,0,Yes,11536.36445
+22,24,Arranged,Secondary,136379,Other,Urban,Low,1,Yes,9102.69189
+25,31,Arranged,Graduate,61889,Other,Urban,Moderate,3,No,5046.974761
+27,32,Arranged,No Education,40944,Jain,Rural,High,1,No,3707.512318
+28,24,Arranged,No Education,104555,Sikh,Urban,Moderate,2,Yes,7464.979691
+16,26,Love,Secondary,43134,Other,Urban,Moderate,0,No,3854.582829
+15,33,Arranged,Primary,163395,Muslim,Rural,High,2,Yes,10417.35359
+3,25,Love,Graduate,30954,Sikh,Urban,Moderate,4,Yes,3008.764725
+37,24,Love,Primary,191093,Jain,Rural,High,0,Yes,11708.94398
+7,20,Love,No Education,94959,Sikh,Rural,High,2,No,6947.366794
+21,27,Love,Primary,9992,Hindu,Rural,Moderate,4,No,1293.127384
+9,24,Love,No Education,6961,Sikh,Urban,High,2,No,987.061557
+39,34,Arranged,Primary,17497,Muslim,Rural,Moderate,4,No,1965.091289
+18,31,Arranged,Secondary,168623,Hindu,Rural,High,4,Yes,10665.14801
+4,20,Arranged,Postgraduate,191827,Christian,Rural,Low,0,Yes,11742.49701
+25,29,Love,Secondary,18255,Jain,Rural,High,1,No,2028.326372
+14,30,Arranged,Secondary,140639,Jain,Urban,High,4,Yes,9314.09834
+9,19,Arranged,Postgraduate,53847,Sikh,Rural,Moderate,4,No,4548.854937
+26,20,Love,Postgraduate,184075,Other,Urban,High,0,No,11386.45842
+2,22,Love,Graduate,25389,Hindu,Rural,Low,1,Yes,2594.901419
+20,28,Love,Graduate,180595,Christian,Urban,Low,3,Yes,11225.39497
+28,25,Love,Secondary,128802,Hindu,Rural,High,3,No,8722.475802
+7,29,Arranged,Secondary,66576,Jain,Urban,High,1,Yes,5329.650233
+8,24,Love,No Education,48919,Hindu,Rural,Low,2,No,4234.314213
+35,32,Love,No Education,8358,Christian,Urban,Moderate,0,No,1131.618644
+14,34,Arranged,Graduate,93535,Other,Urban,Low,1,No,6869.449716
+17,21,Arranged,Graduate,110982,Sikh,Urban,Low,3,Yes,7804.902035
+36,30,Love,No Education,10698,Muslim,Rural,High,4,No,1360.793223
+4,18,Arranged,No Education,71809,Hindu,Urban,High,3,No,5639.35737
+2,33,Love,Primary,98079,Muslim,Urban,Low,4,No,7117.057306
+6,30,Love,Primary,60805,Jain,Urban,Moderate,0,Yes,4980.835787
+4,27,Arranged,No Education,167421,Sikh,Urban,Low,4,No,10608.35079
+29,29,Arranged,Primary,186320,Sikh,Rural,Low,1,No,11489.95278
+18,19,Love,Postgraduate,80033,Hindu,Urban,Moderate,4,No,6114.795657
+26,20,Love,Graduate,103239,Other,Urban,Low,2,No,7394.730966
+34,27,Love,Graduate,135407,Sikh,Urban,Low,1,Yes,9054.222176
+10,19,Arranged,No Education,49041,Hindu,Rural,High,0,No,4242.195367
+36,30,Love,Secondary,36954,Hindu,Urban,Moderate,1,Yes,3434.293705
+14,30,Love,No Education,13002,Muslim,Urban,High,2,No,1574.232616
+31,20,Love,Primary,74783,Sikh,Urban,High,0,Yes,5812.805876
+15,24,Love,Secondary,112524,Hindu,Urban,Moderate,3,No,7885.706717
+8,31,Love,Primary,129857,Muslim,Rural,Moderate,2,No,8775.749244
+14,34,Arranged,Postgraduate,24738,Christian,Urban,Low,0,No,2545.055426
+23,29,Love,Primary,15703,Muslim,Urban,High,4,Yes,1812.571138
+21,33,Love,Postgraduate,118776,Muslim,Rural,Moderate,1,Yes,8210.50254
+16,29,Love,Postgraduate,185494,Hindu,Rural,High,0,No,11451.91121
+18,32,Love,Primary,197971,Jain,Rural,High,1,Yes,12022.09314
+24,27,Arranged,Primary,148464,Jain,Urban,Moderate,4,No,9698.247585
+26,24,Arranged,Postgraduate,49724,Other,Rural,Low,0,No,4286.22551
+25,22,Arranged,Secondary,37299,Jain,Urban,High,3,No,3458.203521
+29,18,Love,Postgraduate,20641,Muslim,Rural,Moderate,2,No,2223.198537
+15,34,Love,Graduate,84534,Other,Urban,Low,0,Yes,6369.715309
+1,20,Arranged,Postgraduate,11305,Hindu,Rural,High,4,No,1418.06827
+25,30,Arranged,Secondary,23782,Sikh,Urban,Moderate,0,No,2471.247663
+7,31,Arranged,Graduate,83257,Muslim,Rural,High,1,No,6297.748572
+9,21,Love,No Education,82963,Muslim,Urban,Moderate,0,No,6281.140341
+24,22,Love,No Education,126987,Other,Urban,Moderate,3,No,8630.565334
+1,33,Arranged,Secondary,156638,Hindu,Urban,High,0,No,10094.08396
+8,18,Arranged,Postgraduate,129591,Christian,Urban,High,2,No,8762.327652
+24,31,Arranged,Primary,72766,Muslim,Urban,Moderate,0,No,5695.366585
+11,32,Love,Secondary,11511,Christian,Urban,Low,1,No,1437.327145
+17,26,Love,Graduate,119816,Christian,Urban,High,0,No,8264.105496
+8,32,Love,Graduate,162249,Jain,Urban,Moderate,3,No,10362.76891
+35,34,Arranged,No Education,9765,Hindu,Rural,Moderate,4,No,1271.11584
+35,21,Arranged,Graduate,156426,Christian,Urban,Low,0,No,10083.88485
+33,29,Love,Secondary,28929,Hindu,Urban,Low,0,No,2860.545521
+5,22,Arranged,Graduate,164892,Jain,Rural,Low,2,No,10488.51058
+39,22,Love,Secondary,116576,Hindu,Urban,High,3,No,8096.717281
+28,28,Arranged,Primary,165595,Muslim,Rural,Moderate,4,No,10521.86972
+7,23,Arranged,No Education,76088,Christian,Urban,Moderate,1,No,5888.360749
+9,24,Arranged,Graduate,82525,Hindu,Rural,Moderate,0,No,6256.369743
+8,31,Arranged,Secondary,18780,Sikh,Rural,Low,4,Yes,2071.733205
+12,28,Love,Postgraduate,11589,Hindu,Urban,Moderate,1,No,1444.596465
+34,30,Arranged,No Education,170884,Christian,Rural,High,3,No,10771.70805
+33,19,Love,Primary,98664,Jain,Urban,Low,3,Yes,7148.720776
+23,24,Love,Secondary,182011,Jain,Urban,Low,4,No,11291.0253
+24,21,Love,Primary,187565,Christian,Urban,Low,1,Yes,11547.21074
+37,25,Arranged,Primary,109188,Muslim,Urban,Low,3,No,7710.532498
+35,30,Love,Graduate,98326,Muslim,Rural,High,4,Yes,7130.432154
+22,31,Love,Graduate,45953,Jain,Urban,Moderate,3,No,4041.138514
+27,27,Love,Secondary,70785,Jain,Rural,High,3,No,5579.216774
+35,28,Arranged,Postgraduate,24309,Christian,Rural,Moderate,3,Yes,2512.025767
+1,19,Arranged,Secondary,59195,Muslim,Urban,High,2,No,4882.048193
+35,26,Love,Postgraduate,30901,Jain,Urban,Low,1,No,3004.917395
+37,34,Arranged,Primary,159648,Muslim,Urban,Low,4,Yes,10238.51709
+14,20,Love,No Education,167580,Jain,Urban,High,4,No,10615.86982
+3,23,Love,Secondary,30464,Hindu,Rural,High,1,No,2973.130923
+1,22,Arranged,Secondary,196353,Sikh,Urban,Moderate,1,No,11948.67873
+5,22,Love,Postgraduate,21260,Other,Rural,High,1,No,2272.799428
+26,32,Arranged,Primary,129997,Hindu,Urban,High,1,Yes,8782.810438
+14,34,Arranged,Primary,40440,Other,Urban,Moderate,0,Yes,3673.386334
+39,26,Love,Postgraduate,100082,Jain,Urban,Moderate,4,No,7225.274067
+27,20,Arranged,Primary,110583,Sikh,Urban,Moderate,0,No,7783.947165
+9,34,Arranged,Graduate,61683,Sikh,Rural,High,3,No,5034.428681
+15,27,Love,No Education,129206,Jain,Rural,Moderate,3,No,8742.889278
+15,20,Love,Secondary,177502,Jain,Urban,Low,4,Yes,11081.58095
+26,34,Arranged,No Education,138059,Muslim,Rural,Low,3,No,9186.260703
+13,20,Arranged,Secondary,161177,Jain,Rural,Low,1,No,10311.6203
+32,20,Love,Graduate,83484,Christian,Urban,High,0,Yes,6310.561757
+39,23,Arranged,Primary,149098,Jain,Urban,Low,1,Yes,9729.144193
+32,30,Arranged,Postgraduate,73309,Christian,Rural,High,3,No,5727.062954
+4,32,Arranged,Graduate,50927,Jain,Rural,High,0,No,4363.407009
+30,26,Arranged,No Education,193607,Muslim,Rural,Low,1,No,11823.7305
+37,21,Arranged,Postgraduate,47946,Christian,Rural,Moderate,4,Yes,4171.278952
+23,31,Arranged,Primary,131503,Hindu,Urban,High,1,No,8858.647267
+39,22,Arranged,Graduate,192633,Christian,Urban,Low,3,No,11779.30385
+15,19,Love,Postgraduate,146449,Muslim,Rural,High,0,No,9599.827722
+29,28,Love,Graduate,58592,Other,Urban,Moderate,4,No,4844.874044
+36,26,Love,Graduate,143419,Christian,Rural,Moderate,0,No,9451.181879
+13,20,Love,Primary,38776,Jain,Rural,Low,4,Yes,3559.939614
+32,26,Love,Secondary,139855,Jain,Urban,High,0,Yes,9275.314965
+7,20,Arranged,Postgraduate,60798,Other,Rural,High,3,Yes,4980.407724
+22,19,Arranged,Primary,140370,Muslim,Rural,High,4,No,9300.797485
+28,29,Arranged,Graduate,75204,Sikh,Urban,High,2,Yes,5837.21656
+2,27,Arranged,Primary,91207,Jain,Urban,Low,0,Yes,6741.416367
+6,26,Love,Secondary,105356,Hindu,Rural,Moderate,0,No,7507.627599
+28,32,Arranged,Postgraduate,191233,Muslim,Rural,Low,1,No,11715.34626
+28,25,Arranged,Secondary,65652,Christian,Urban,High,4,No,5274.33372
+20,22,Love,No Education,170556,Christian,Rural,High,2,Yes,10756.27182
+30,28,Arranged,Postgraduate,134572,Hindu,Rural,Moderate,3,No,9012.513584
+11,19,Arranged,Secondary,25922,Jain,Urban,High,1,Yes,2635.471238
+28,32,Love,Graduate,170100,Muslim,Urban,Low,2,No,10734.79918
+25,23,Arranged,Postgraduate,156388,Hindu,Urban,Low,4,Yes,10082.05634
+39,25,Arranged,Postgraduate,81996,Jain,Urban,Moderate,2,No,6226.408227
+33,22,Arranged,Primary,153040,Muslim,Urban,Low,0,Yes,9920.508357
+1,33,Arranged,Graduate,35266,Christian,Urban,Low,0,No,3316.47882
+27,23,Arranged,No Education,160072,Muslim,Rural,Low,1,Yes,10258.80674
+13,22,Love,Secondary,150083,Other,Rural,Low,4,No,9777.080008
+3,33,Love,Primary,7866,Sikh,Urban,High,4,No,1081.463714
+39,30,Love,Secondary,117669,Muslim,Urban,Low,2,No,8153.315322
+6,22,Love,No Education,10898,Sikh,Rural,Moderate,1,No,1379.753654
+8,30,Love,No Education,23395,Muslim,Rural,Moderate,4,No,2441.156413
+27,34,Love,Postgraduate,175091,Sikh,Rural,Low,0,No,10969.03643
+9,25,Arranged,No Education,9006,Other,Urban,Moderate,2,Yes,1196.549766
+37,30,Love,Secondary,170465,Christian,Urban,Low,3,No,10751.98788
+33,20,Love,Graduate,15956,Jain,Rural,Moderate,0,No,1834.337994
+24,25,Arranged,Graduate,186114,Sikh,Urban,Moderate,1,No,11480.46943
+15,19,Arranged,Postgraduate,142150,Other,Urban,Low,4,No,9388.691107
+32,25,Love,Secondary,165703,Sikh,Urban,Low,0,Yes,10526.99141
+32,30,Arranged,Secondary,100676,Christian,Rural,High,3,No,7257.260322
+24,30,Love,No Education,126724,Sikh,Rural,Low,3,Yes,8617.219625
+12,18,Arranged,Secondary,67901,Other,Urban,Low,1,No,5408.634703
+39,23,Love,Primary,112227,Other,Urban,High,0,No,7870.165124
+2,33,Arranged,No Education,122192,Hindu,Urban,Low,2,Yes,8386.127295
+3,25,Arranged,Primary,177646,Christian,Urban,Low,0,No,11088.2905
+37,18,Love,Postgraduate,36417,Hindu,Urban,High,3,No,3396.964509
+17,33,Love,Graduate,93020,Christian,Rural,Low,1,No,6841.196496
+2,26,Love,Postgraduate,88639,Sikh,Urban,Low,1,Yes,6599.21776
+2,30,Love,Graduate,99881,Other,Urban,High,2,No,7214.43954
+28,28,Love,Postgraduate,175526,Hindu,Urban,High,1,No,10989.37098
+23,30,Arranged,Secondary,137659,Sikh,Rural,Moderate,1,No,9166.386877
+37,27,Love,Primary,126688,Other,Rural,Low,1,No,8615.392289
+32,21,Love,Graduate,120584,Christian,Urban,Moderate,1,Yes,8303.613464
+33,23,Arranged,No Education,190782,Other,Rural,Moderate,1,No,11694.71751
+1,24,Arranged,Primary,91567,Sikh,Rural,High,3,No,6761.26904
+19,22,Love,No Education,80886,Hindu,Rural,Low,0,Yes,6163.380013
+2,28,Arranged,Primary,154888,Hindu,Rural,Low,4,No,10009.78782
+32,27,Love,Postgraduate,184689,Sikh,Rural,Moderate,4,No,11414.79544
+6,27,Arranged,Graduate,77373,Muslim,Urban,High,4,No,5962.437122
+32,28,Arranged,Graduate,170289,Christian,Rural,Low,3,No,10743.7008
+4,24,Love,Primary,25884,Christian,Rural,High,1,No,2632.585883
+11,21,Love,Secondary,10454,Sikh,Urban,Low,4,No,1337.539216
+17,19,Arranged,Secondary,79960,Muslim,Urban,Moderate,1,No,6110.631707
+38,31,Arranged,No Education,107421,Hindu,Urban,Low,2,No,7617.197951
+5,29,Arranged,Postgraduate,198743,Jain,Rural,Moderate,2,No,12057.06784
+34,24,Arranged,Primary,52111,Sikh,Rural,Low,4,Yes,4438.91914
+6,19,Arranged,No Education,175685,Muslim,Rural,Low,2,No,10996.80041
+22,30,Love,No Education,125592,Muslim,Rural,Moderate,3,Yes,8559.6968
+11,31,Arranged,Primary,64993,Christian,Urban,High,3,No,5234.761116
+16,34,Arranged,Postgraduate,133652,Hindu,Rural,Low,4,Yes,8966.483109
+33,26,Love,No Education,144920,Other,Rural,Moderate,1,Yes,9524.916528
+9,34,Arranged,Postgraduate,83672,Muslim,Urban,Moderate,0,No,6321.166867
+6,25,Arranged,Graduate,71125,Other,Rural,High,1,No,5599.209655
+16,19,Love,Postgraduate,122509,Jain,Rural,Low,1,No,8402.361419
+29,30,Love,Secondary,66602,Other,Rural,Moderate,1,No,5331.20393
+3,20,Love,Secondary,47222,Hindu,Rural,High,1,No,4124.164349
+20,33,Love,Postgraduate,54223,Hindu,Urban,Moderate,0,Yes,4572.546677
+36,23,Arranged,Secondary,70333,Other,Urban,Low,2,No,5552.600234
+19,24,Arranged,Graduate,188804,Sikh,Urban,High,1,No,11604.09712
+26,27,Love,Primary,127650,Muslim,Urban,Moderate,3,No,8664.17763
+3,26,Love,Secondary,54420,Sikh,Urban,High,4,No,4584.942989
+19,19,Arranged,Secondary,80504,Other,Rural,Low,4,Yes,6141.638575
+20,32,Love,Postgraduate,7462,Muslim,Rural,High,3,Yes,1039.682251
+32,22,Arranged,Graduate,14460,Christian,Urban,Low,1,No,1704.298926
+7,21,Love,Primary,104319,Sikh,Urban,Moderate,0,No,7452.398478
+33,21,Arranged,Postgraduate,145347,Sikh,Urban,Low,2,No,9545.856882
+39,21,Love,Postgraduate,149341,Other,Rural,Moderate,4,Yes,9740.977428
+18,34,Love,Graduate,134593,Jain,Urban,Moderate,2,No,9013.563345
+1,29,Arranged,Primary,127672,Other,Rural,Low,0,No,8665.29221
+11,34,Love,Graduate,77920,Sikh,Rural,Moderate,4,Yes,5993.875139
+28,27,Arranged,Primary,27553,Muslim,Rural,High,2,No,2758.327595
+25,18,Arranged,Graduate,160438,Jain,Rural,Moderate,0,Yes,10276.30995
+23,31,Arranged,Postgraduate,49036,Other,Urban,Low,2,No,4241.872467
+31,32,Arranged,Postgraduate,153441,Other,Rural,High,1,Yes,9939.904354
+35,21,Love,Secondary,75021,Sikh,Urban,Moderate,2,No,5826.610011
+7,20,Love,Graduate,112205,Christian,Rural,Moderate,1,No,7869.01348
+16,29,Arranged,No Education,166215,Other,Rural,Low,1,Yes,10551.2605
+26,24,Love,Secondary,165497,Sikh,Rural,High,0,No,10517.22153
+2,28,Arranged,Graduate,93209,Hindu,Urban,Low,3,No,6851.569751
+1,18,Love,Primary,80139,Jain,Rural,Moderate,4,No,6120.840225
+12,23,Love,Secondary,10368,Hindu,Rural,High,0,No,1329.310423
+5,32,Love,Postgraduate,140693,Jain,Urban,Low,1,No,9316.767622
+37,32,Love,No Education,63829,Other,Urban,Low,1,Yes,5164.613707
+32,28,Arranged,Secondary,134036,Christian,Rural,Low,0,No,8985.705571
+9,19,Arranged,Secondary,196366,Sikh,Rural,Low,3,No,11949.2692
+35,31,Love,Postgraduate,19719,Sikh,Urban,Low,4,No,2148.611227
+19,19,Love,Graduate,34227,Sikh,Rural,High,2,No,3243.250937
+16,21,Arranged,Primary,114430,Other,Urban,Low,0,No,7985.198895
+3,34,Love,Postgraduate,143638,Jain,Rural,High,4,No,9461.952119
+20,20,Arranged,Primary,17306,Sikh,Urban,Low,4,No,1949.048623
+24,30,Arranged,Graduate,58822,Hindu,Rural,Moderate,1,No,4859.064635
+33,26,Arranged,Secondary,29042,Sikh,Urban,Moderate,2,Yes,2868.884381
+24,24,Love,Primary,151158,Other,Urban,Low,0,No,9829.304762
+11,32,Arranged,No Education,153459,Christian,Urban,Moderate,1,No,9940.774696
+8,28,Love,No Education,163114,Hindu,Urban,High,1,Yes,10403.9784
+36,19,Arranged,Postgraduate,94424,Sikh,Urban,Low,3,Yes,6918.12817
+38,32,Love,Graduate,187690,Sikh,Rural,High,4,No,11552.9542
+20,31,Love,Postgraduate,154395,Muslim,Rural,Low,0,No,9985.996857
+35,28,Love,Postgraduate,23019,Jain,Urban,Moderate,0,Yes,2411.799292
+25,20,Arranged,Postgraduate,80426,Hindu,Rural,High,0,No,6137.196009
+35,34,Arranged,No Education,45863,Muslim,Rural,Moderate,1,No,4035.228226
+25,29,Love,No Education,116023,Christian,Rural,Moderate,3,No,8068.030428
+29,32,Love,Postgraduate,146355,Jain,Rural,Low,2,No,9595.228068
+18,33,Love,No Education,154351,Hindu,Rural,High,1,No,9983.872589
+2,23,Arranged,Postgraduate,67780,Hindu,Urban,Low,3,No,5401.43811
+35,22,Arranged,No Education,27908,Sikh,Rural,Low,4,No,2784.82077
+16,20,Arranged,Primary,197656,Jain,Rural,Low,0,No,12007.81244
+36,18,Love,Postgraduate,131278,Sikh,Rural,Moderate,2,No,8847.33112
+33,23,Love,Postgraduate,118002,Christian,Urban,Low,1,Yes,8170.532278
+4,32,Arranged,Graduate,186297,Other,Rural,High,2,No,11488.89409
+33,19,Arranged,Secondary,174024,Sikh,Rural,High,4,Yes,10919.10398
+14,20,Love,Secondary,105706,Christian,Rural,Moderate,0,No,7526.236921
+21,34,Arranged,Graduate,173735,Other,Urban,High,2,No,10905.56628
+20,29,Arranged,Graduate,127019,Jain,Rural,Low,4,Yes,8632.188667
+8,32,Arranged,Graduate,114708,Jain,Urban,Moderate,1,No,7999.67508
+7,29,Arranged,Secondary,197453,Hindu,Rural,Low,3,No,11998.60626
+3,33,Arranged,Graduate,184001,Christian,Urban,Moderate,1,Yes,11383.04159
+17,25,Arranged,No Education,14343,Christian,Urban,Moderate,0,No,1693.988515
+33,31,Love,Postgraduate,81173,Muslim,Urban,Low,1,Yes,6179.697415
+12,34,Arranged,Postgraduate,105260,Muslim,Rural,High,1,Yes,7502.520589
+22,25,Arranged,Primary,175863,Other,Urban,High,1,No,11005.11562
+22,32,Love,Primary,165206,Other,Urban,Moderate,1,No,10503.41513
+30,31,Love,Postgraduate,183173,Muslim,Urban,Low,0,No,11344.78624
+38,24,Love,No Education,74443,Other,Urban,Low,4,No,5793.066331
+38,20,Arranged,Secondary,62530,Sikh,Rural,Moderate,2,Yes,5085.946237
+8,29,Love,Secondary,182871,Muslim,Rural,High,3,Yes,11330.82229
+27,20,Arranged,No Education,140899,Christian,Rural,Low,2,No,9326.948053
+27,31,Arranged,Secondary,101143,Sikh,Rural,High,2,No,7282.374157
+34,32,Arranged,Graduate,198725,Other,Urban,High,3,No,12056.25276
+21,31,Love,Postgraduate,149771,Jain,Rural,Moderate,0,No,9761.904938
+30,24,Love,Postgraduate,119527,Hindu,Urban,Moderate,3,Yes,8249.221943
+33,34,Love,No Education,141385,Muslim,Rural,High,0,No,9350.951016
+28,29,Love,Secondary,149670,Jain,Rural,Low,2,Yes,9756.990778
+33,21,Love,Primary,116362,Other,Rural,Low,0,No,8085.620143
+5,26,Arranged,Primary,33807,Christian,Urban,Moderate,4,Yes,3213.490203
+19,23,Arranged,Secondary,181298,Hindu,Rural,High,3,No,11257.99464
+4,33,Arranged,Primary,64550,Jain,Rural,Low,4,No,5208.101993
+35,19,Arranged,No Education,8558,Hindu,Rural,Low,2,No,1151.791104
+17,25,Love,No Education,55113,Muslim,Urban,Moderate,3,Yes,4628.460247
+28,28,Love,Secondary,57999,Other,Rural,High,2,No,4808.221611
+30,30,Arranged,Primary,191950,Christian,Rural,Low,4,No,11748.11646
+29,34,Love,No Education,172415,Other,Urban,Moderate,2,No,10843.66036
+6,25,Love,No Education,63219,Hindu,Urban,Low,3,No,5127.72318
+35,31,Arranged,Graduate,171258,Jain,Rural,Low,3,No,10789.29995
+37,32,Arranged,Graduate,173038,Muslim,Rural,Low,2,Yes,10872.893
+24,23,Love,No Education,169841,Muslim,Rural,Moderate,3,No,10722.5966
+29,28,Love,Secondary,58218,Other,Urban,High,3,No,4821.768691
+31,30,Arranged,Postgraduate,24229,Jain,Urban,Moderate,2,No,2505.850093
+35,18,Arranged,Postgraduate,80209,Jain,Urban,High,4,No,6124.830809
+33,23,Arranged,No Education,32877,Hindu,Rural,Low,3,No,3147.254975
+21,26,Love,No Education,194073,Other,Urban,High,3,No,11844.9659
+32,25,Arranged,No Education,102137,Other,Rural,Low,3,No,7335.730772
+23,28,Arranged,Secondary,43084,Sikh,Urban,Low,3,No,3851.246516
+33,26,Love,Graduate,86780,Other,Urban,Moderate,2,Yes,6495.626411
+3,34,Love,No Education,152878,Muslim,Urban,Low,4,No,9912.668912
+18,29,Love,No Education,42034,Hindu,Rural,Moderate,4,Yes,3780.954783
+25,31,Love,Primary,176389,Jain,Rural,High,0,No,11029.67506
+31,32,Love,Secondary,60468,Other,Rural,High,3,No,4960.213355
+3,33,Arranged,No Education,155166,Hindu,Rural,Low,3,No,10023.19494
+24,18,Arranged,Primary,193868,Other,Urban,Moderate,0,No,11835.62574
+32,27,Love,Postgraduate,15589,Jain,Rural,Low,4,Yes,1802.73412
+22,25,Love,No Education,62221,Christian,Urban,Moderate,1,Yes,5067.172391
+23,18,Love,No Education,6657,Jain,Rural,Moderate,1,No,954.6646535
+2,19,Love,Primary,103300,Jain,Rural,Moderate,4,No,7397.992177
+27,18,Love,Secondary,122229,Jain,Urban,High,3,No,8388.02268
+2,18,Arranged,No Education,44531,Other,Urban,Moderate,1,No,3947.407914
+26,26,Arranged,Postgraduate,57227,Sikh,Rural,High,2,No,4760.362645
+17,30,Arranged,No Education,8164,Jain,Rural,Moderate,2,Yes,1111.934027
+33,18,Arranged,Postgraduate,98078,Muslim,Urban,High,0,Yes,7117.003139
+9,30,Love,Graduate,46247,Muslim,Urban,High,4,Yes,4060.425034
+39,24,Arranged,Graduate,155673,Hindu,Urban,High,4,Yes,10047.63038
+29,19,Love,Postgraduate,55599,Sikh,Urban,Low,1,No,4658.896034
+26,23,Love,Secondary,140624,Hindu,Urban,Moderate,3,No,9313.356827
+35,24,Love,No Education,145489,Muslim,Rural,Low,4,No,9552.817193
+25,31,Arranged,No Education,194651,Muslim,Rural,Moderate,1,No,11871.28712
+24,32,Love,Graduate,73207,Christian,Rural,Moderate,1,No,5721.113496
+13,19,Arranged,Postgraduate,77055,Jain,Rural,Low,4,Yes,5944.134634
+7,27,Arranged,No Education,107266,Muslim,Urban,High,1,Yes,7608.992207
+36,29,Love,No Education,83270,Other,Urban,Moderate,0,Yes,6298.482606
+20,34,Love,Secondary,116426,Other,Urban,High,0,Yes,8088.939455
+1,25,Love,Primary,139794,Hindu,Rural,Low,4,Yes,9272.295072
+8,28,Arranged,Graduate,75442,Hindu,Urban,High,3,No,5851.001081
+16,20,Love,Graduate,100632,Jain,Urban,Moderate,0,Yes,7254.892615
+14,23,Arranged,Primary,176103,Jain,Rural,Moderate,0,No,11016.32376
+12,26,Love,No Education,26438,Christian,Rural,Moderate,4,No,2674.545939
+23,23,Love,Secondary,63819,Sikh,Rural,Low,2,Yes,5164.009668
+15,26,Arranged,Secondary,48856,Hindu,Urban,Moderate,1,Yes,4230.242485
+28,24,Arranged,Graduate,169648,Jain,Urban,Low,0,No,10713.50048
+34,26,Arranged,Secondary,46938,Hindu,Rural,High,2,No,4105.632987
+2,29,Arranged,Primary,185100,Jain,Rural,Moderate,3,No,11433.75035
+32,25,Arranged,No Education,64807,Muslim,Urban,Moderate,2,No,5223.573527
+23,25,Arranged,Primary,54877,Hindu,Rural,Moderate,4,Yes,4613.65619
+22,32,Love,Postgraduate,48461,Muslim,Urban,High,3,No,4204.682949
+25,24,Love,Graduate,98474,Hindu,Rural,Moderate,3,No,7138.442149
+22,28,Arranged,Secondary,176541,Sikh,Rural,Low,2,No,11036.76863
+22,33,Love,Postgraduate,88136,Christian,Rural,High,4,No,6571.243325
+6,21,Arranged,Secondary,25435,Other,Urban,High,0,No,2598.411215
+15,23,Love,No Education,150263,Other,Urban,High,2,Yes,9785.831215
+37,20,Love,No Education,89726,Other,Rural,High,0,No,6659.534385
+33,26,Arranged,No Education,163458,Muslim,Urban,High,2,No,10420.3515
+8,27,Arranged,Secondary,167793,Jain,Rural,Low,0,No,10625.93965
+5,31,Arranged,Postgraduate,59786,Other,Rural,High,2,No,4918.389453
+39,28,Love,No Education,18704,Sikh,Urban,Moderate,3,Yes,2065.468794
+4,29,Arranged,Postgraduate,61635,Other,Urban,High,1,No,5031.503796
+6,29,Love,Secondary,138195,Hindu,Urban,High,3,Yes,9193.014474
+32,30,Arranged,Postgraduate,95710,Muslim,Urban,High,0,No,6988.339785
+30,30,Love,Secondary,67993,Hindu,Rural,High,4,No,5414.104316
+35,31,Love,Secondary,117752,Hindu,Urban,High,3,No,8157.607791
+16,21,Arranged,Graduate,161488,Hindu,Urban,Low,1,No,10326.46799
+13,30,Love,Secondary,137886,Christian,Rural,Low,0,Yes,9177.667068
+30,25,Love,Secondary,83537,Christian,Rural,High,3,No,6313.552108
+19,29,Arranged,Primary,55258,Jain,Rural,Low,2,No,4637.547984
+17,23,Love,No Education,152580,Muslim,Rural,Moderate,4,No,9898.242699
+19,22,Arranged,Graduate,90166,Sikh,Urban,High,0,No,6683.896797
+28,26,Arranged,Graduate,118710,Sikh,Urban,Moderate,3,Yes,8207.096806
+26,20,Arranged,Graduate,40699,Sikh,Rural,Moderate,0,No,3690.93669
+37,27,Arranged,Primary,51335,Hindu,Rural,High,2,No,4389.477871
+26,20,Love,Secondary,51806,Christian,Urban,Moderate,1,Yes,4419.509113
+23,32,Love,No Education,82853,Muslim,Urban,Moderate,3,No,6274.922541
+9,18,Love,Postgraduate,199840,Hindu,Urban,Moderate,0,No,12106.70713
+12,24,Arranged,Secondary,40739,Christian,Urban,High,0,No,3693.64464
+1,29,Love,Primary,39785,Christian,Urban,High,0,Yes,3628.87436
+1,34,Love,Secondary,168052,Other,Rural,Moderate,1,Yes,10638.17982
+34,22,Arranged,Secondary,90016,Other,Rural,High,0,No,6675.594825
+32,21,Arranged,Primary,137681,Muslim,Rural,High,4,No,9167.480318
+25,29,Love,Graduate,71253,Muslim,Rural,Moderate,4,Yes,5606.730101
+1,34,Arranged,Graduate,96128,Muslim,Urban,High,0,No,7011.109645
+16,26,Arranged,No Education,164213,Hindu,Rural,Low,4,No,10456.25603
+39,21,Arranged,No Education,166081,Jain,Urban,High,3,No,10544.91066
+5,19,Arranged,Graduate,132581,Muslim,Urban,Low,4,Yes,8912.796244
+22,21,Love,Postgraduate,115966,Other,Urban,Moderate,0,No,8065.071586
+29,19,Arranged,Secondary,142854,Jain,Urban,High,2,No,9423.376355
+3,32,Arranged,Postgraduate,104352,Hindu,Urban,Moderate,3,No,7454.158149
+12,19,Arranged,Secondary,162005,Jain,Urban,Moderate,1,No,10351.13443
+26,21,Arranged,Graduate,82154,Sikh,Urban,Moderate,0,Yes,6235.362157
+16,23,Arranged,No Education,144379,Jain,Rural,Moderate,1,No,9498.363048
+37,24,Arranged,No Education,113297,Muslim,Urban,Moderate,2,No,7926.108038
+22,27,Arranged,Postgraduate,43346,Hindu,Rural,High,1,No,3868.717916
+29,29,Arranged,No Education,117138,Muslim,Rural,Low,0,No,8125.835661
+14,20,Love,Graduate,55772,Other,Urban,High,0,Yes,4669.713864
+28,30,Arranged,Postgraduate,45149,Sikh,Urban,High,2,No,3988.235058
+5,25,Love,Secondary,91700,Other,Rural,High,0,Yes,6768.598489
+30,32,Arranged,No Education,163598,Muslim,Rural,High,2,No,10427.01246
+5,18,Arranged,Primary,101758,Muslim,Rural,Low,2,No,7315.402156
+12,20,Arranged,No Education,133447,Muslim,Rural,High,0,No,8956.215382
+16,25,Arranged,Secondary,10695,Christian,Urban,Moderate,4,No,1360.508136
+26,21,Love,Postgraduate,44169,Sikh,Urban,High,2,No,3923.42627
+26,33,Arranged,Secondary,52947,Muslim,Urban,High,0,Yes,4491.974682
+21,27,Arranged,Primary,183296,Muslim,Rural,Low,4,No,11350.47187
+39,29,Love,Graduate,50865,Other,Urban,Low,2,No,4359.440631
+36,31,Love,No Education,161625,Other,Rural,Moderate,4,Yes,10333.0063
+33,31,Arranged,Postgraduate,109501,Muslim,Urban,High,3,Yes,7727.025353
+30,19,Love,Graduate,65410,Hindu,Rural,High,3,No,5259.813507
+37,22,Love,Secondary,108754,Christian,Urban,High,4,No,7687.64395
+23,22,Love,Postgraduate,95895,Other,Urban,Moderate,2,No,6998.42046
+10,23,Arranged,Graduate,160888,Hindu,Rural,Low,0,Yes,10297.81642
+5,30,Arranged,Postgraduate,191098,Christian,Rural,Moderate,1,Yes,11709.17265
+36,26,Arranged,Primary,55705,Muslim,Rural,High,0,Yes,4665.525311
+34,32,Love,Primary,197994,Sikh,Rural,Low,1,Yes,12023.13563
+31,31,Arranged,No Education,120700,Jain,Rural,Low,1,No,8309.575256
+10,24,Love,No Education,78914,Jain,Urban,Moderate,2,Yes,6050.860982
+19,19,Arranged,Primary,6881,Muslim,Rural,Low,4,No,978.5714778
+32,24,Arranged,Postgraduate,175639,Other,Urban,Low,0,No,10994.65119
+1,23,Love,Primary,52365,Hindu,Urban,High,4,No,4455.06157
+5,34,Arranged,No Education,84211,Sikh,Urban,High,3,Yes,6351.538504
+4,19,Love,Primary,161078,Christian,Urban,Low,2,Yes,10306.89234
+16,20,Love,Primary,46198,Muslim,Urban,Low,2,No,4057.212779
+24,22,Arranged,Postgraduate,158903,Sikh,Rural,Moderate,3,Yes,10202.83351
+16,22,Love,Graduate,105649,Sikh,Rural,Moderate,0,Yes,7523.207327
+2,18,Arranged,No Education,152531,Other,Urban,Low,3,No,9895.86992
+28,25,Arranged,Postgraduate,168515,Christian,Urban,High,0,No,10660.04897
+32,29,Love,Primary,178388,Sikh,Rural,Low,1,Yes,11122.84146
+27,21,Arranged,Primary,141949,Other,Rural,Low,2,No,9378.780084
+20,30,Love,Graduate,44553,Hindu,Urban,High,0,No,3948.863765
+24,32,Arranged,No Education,140994,Other,Rural,High,4,Yes,9331.641639
+12,28,Arranged,No Education,127778,Hindu,Rural,Moderate,4,Yes,8670.661775
+35,27,Arranged,Secondary,122018,Hindu,Rural,Moderate,2,No,8377.211909
+33,20,Arranged,No Education,140758,Sikh,Urban,Moderate,3,Yes,9319.980302
+33,31,Arranged,Graduate,37766,Other,Rural,Moderate,3,No,3490.479256
+37,33,Love,Secondary,37006,Hindu,Urban,High,0,No,3437.901116
+12,27,Love,Secondary,36422,Christian,Urban,Low,3,No,3397.312721
+3,27,Love,Primary,121590,Sikh,Urban,Moderate,2,No,8355.268373
+1,29,Love,Primary,17205,Other,Urban,Moderate,0,Yes,1940.547187
+33,26,Love,No Education,159599,Other,Urban,High,1,No,10236.17142
+10,18,Love,Secondary,154515,Jain,Rural,High,3,No,9991.789533
+29,22,Arranged,Primary,152596,Other,Urban,Low,3,No,9899.017442
+13,25,Arranged,Graduate,121477,Sikh,Urban,Low,0,Yes,8349.471602
+12,28,Love,Primary,33202,Christian,Urban,High,4,No,3170.455063
+31,29,Love,Primary,182214,Other,Rural,Moderate,3,No,11300.42354
+2,18,Arranged,Secondary,66692,Jain,Rural,Moderate,2,No,5336.580925
+35,28,Arranged,Secondary,25855,Sikh,Rural,Moderate,3,Yes,2630.383179
+23,22,Arranged,Postgraduate,196444,Hindu,Rural,Low,1,No,11952.81179
+17,32,Love,Graduate,30095,Muslim,Rural,Moderate,3,No,2946.200473
+26,22,Love,Secondary,174796,Muslim,Rural,Moderate,4,No,10955.23904
+8,29,Love,No Education,54241,Hindu,Rural,High,3,Yes,4573.679808
+29,22,Arranged,Graduate,108119,Other,Urban,Moderate,0,No,7654.113138
+26,34,Arranged,Graduate,57003,Muslim,Urban,High,3,No,4746.445519
+10,34,Love,Secondary,99837,Muslim,Rural,Moderate,4,No,7212.067065
+26,29,Love,Graduate,99283,Hindu,Urban,Low,0,No,7182.172703
+34,32,Arranged,Secondary,152044,Other,Urban,Moderate,2,Yes,9872.276873
+7,32,Arranged,Primary,128805,Other,Rural,Moderate,0,No,8722.627447
+4,23,Arranged,Postgraduate,98846,Hindu,Urban,High,1,Yes,7158.561911
+11,29,Arranged,Primary,27927,Other,Urban,High,0,Yes,2786.236296
+29,31,Love,Secondary,125589,Other,Rural,High,2,No,8559.54418
+36,19,Arranged,Secondary,120657,Sikh,Urban,Moderate,3,Yes,8307.365451
+25,26,Arranged,Primary,71630,Sikh,Rural,Moderate,0,Yes,5628.860286
+37,23,Arranged,Secondary,131244,Sikh,Urban,High,2,No,8845.620697
+9,22,Arranged,Graduate,74518,Muslim,Rural,High,4,Yes,5797.422605
+24,22,Arranged,Secondary,181355,Jain,Rural,High,4,No,11260.63645
+35,18,Love,Graduate,86326,Hindu,Rural,Low,0,No,6470.242422
+35,34,Love,Primary,148277,Christian,Urban,Moderate,2,No,9689.12816
+36,31,Love,Postgraduate,125243,Jain,Urban,High,2,No,8541.935802
+18,29,Arranged,Graduate,17748,Jain,Rural,Moderate,0,No,1986.106171
+39,27,Love,No Education,157169,Other,Urban,Moderate,1,No,10119.61449
+32,28,Arranged,Secondary,139164,Jain,Urban,High,0,No,9241.086421
+24,19,Arranged,Primary,58311,Hindu,Rural,Low,1,Yes,4827.517648
+23,24,Arranged,No Education,27692,Sikh,Rural,Moderate,0,No,2768.711234
+32,32,Love,Primary,129954,Hindu,Urban,High,1,Yes,8780.641848
+37,28,Arranged,Postgraduate,159934,Sikh,Rural,Moderate,1,No,10252.20453
+12,29,Love,Secondary,135035,Jain,Urban,Moderate,0,No,9035.648706
+13,23,Love,Secondary,84507,Jain,Rural,Moderate,1,Yes,6368.196562
+23,30,Arranged,Postgraduate,85152,Christian,Rural,Moderate,3,Yes,6404.444213
+25,33,Arranged,Secondary,9926,Sikh,Rural,Moderate,4,No,1286.740756
+35,27,Love,Graduate,8969,Jain,Urban,Low,2,Yes,1192.874933
+30,25,Arranged,Primary,40733,Other,Urban,Low,1,Yes,3693.238491
+17,18,Love,No Education,74855,Muslim,Rural,High,1,Yes,5816.983091
+20,25,Arranged,Postgraduate,46743,Christian,Rural,Low,2,No,4092.892519
+25,23,Love,Graduate,135193,Hindu,Rural,Low,1,No,9043.539022
+22,22,Love,No Education,175948,Christian,Urban,Low,2,No,11009.08561
+13,32,Love,No Education,112445,Muslim,Rural,Moderate,0,No,7881.573775
+19,32,Love,Postgraduate,25323,Sikh,Rural,Moderate,3,No,2589.862806
+36,19,Arranged,Graduate,21428,Hindu,Rural,High,3,Yes,2286.19784
+12,18,Arranged,No Education,39578,Hindu,Rural,High,4,No,3614.768658
+19,28,Love,No Education,91486,Sikh,Urban,High,1,No,6756.803918
+12,27,Love,Graduate,69140,Christian,Urban,Moderate,4,No,5482.139547
+9,34,Arranged,Secondary,112325,Jain,Rural,Low,0,Yes,7875.294478
+7,25,Arranged,No Education,88829,Christian,Urban,Low,3,No,6609.774157
+28,32,Arranged,Primary,11364,Muslim,Urban,Moderate,0,Yes,1423.593191
+14,25,Arranged,Graduate,133867,Other,Urban,High,0,No,8977.247409
+31,34,Arranged,No Education,171421,Jain,Rural,High,1,Yes,10796.96395
+19,29,Arranged,Postgraduate,136763,Christian,Urban,High,0,Yes,9121.816248
+16,25,Love,Primary,100598,Other,Urban,Moderate,3,No,7253.062843
+5,31,Arranged,No Education,181968,Other,Urban,High,4,Yes,11289.0342
+35,21,Arranged,Primary,62062,Sikh,Rural,High,3,No,5057.50285
+12,18,Love,Primary,149933,Muslim,Rural,Moderate,1,No,9769.785301
+25,18,Arranged,Secondary,93302,Muslim,Urban,Low,3,No,6856.672092
+21,33,Arranged,Primary,68928,Muslim,Urban,Moderate,2,No,5469.586299
+36,31,Arranged,Secondary,46347,Jain,Rural,Moderate,4,Yes,4066.977979
+23,33,Arranged,Graduate,8121,Hindu,Rural,Moderate,2,No,1107.55495
+16,22,Arranged,Secondary,88793,Jain,Urban,Moderate,2,No,6607.774438
+39,26,Love,Postgraduate,33164,Christian,Urban,Low,1,No,3167.745422
+39,19,Arranged,No Education,30491,Other,Rural,High,0,No,2975.098184
+14,23,Love,Graduate,64222,Other,Rural,Moderate,2,No,5188.333501
+31,26,Love,Graduate,159237,Hindu,Urban,Low,3,Yes,10218.83649
+5,18,Arranged,Postgraduate,8748,Christian,Rural,High,0,No,1170.844431
+35,26,Love,Secondary,31553,Hindu,Urban,High,3,No,3052.131508
+23,33,Arranged,No Education,121547,Other,Urban,High,3,No,8353.062683
+29,30,Love,Secondary,65380,Jain,Urban,Moderate,0,No,5258.012532
+11,26,Love,Primary,49331,Muslim,Rural,Moderate,0,No,4260.909329
+18,30,Arranged,Secondary,125617,Other,Urban,High,3,Yes,8560.968597
+12,26,Arranged,Graduate,44560,Sikh,Urban,High,1,No,3949.326951
+9,28,Arranged,No Education,58865,Muslim,Rural,High,4,No,4861.716096
+10,21,Arranged,Secondary,182758,Other,Rural,High,4,No,11325.59587
+17,19,Arranged,No Education,80910,Jain,Urban,High,1,No,6164.745097
+38,23,Love,No Education,140747,Hindu,Urban,High,0,Yes,9319.436644
+7,31,Love,Primary,82986,Muslim,Rural,Low,3,No,6282.440162
+13,21,Love,Primary,15068,Jain,Rural,High,4,No,1757.542138
+9,23,Love,Graduate,59460,Christian,Rural,Moderate,3,Yes,4898.354672
+27,23,Love,Postgraduate,105766,Sikh,Urban,Moderate,1,No,7529.42552
+2,19,Love,No Education,51418,Muslim,Urban,Moderate,3,No,4394.775057
+5,30,Love,Postgraduate,31206,Hindu,Urban,High,1,No,3027.034891
+29,26,Arranged,Graduate,133180,Christian,Rural,Moderate,0,No,8942.836293
+37,30,Arranged,No Education,5287,Jain,Urban,Low,1,Yes,803.6240105
+38,28,Love,No Education,27337,Sikh,Rural,High,1,No,2742.16545
+19,18,Love,Postgraduate,156738,Hindu,Urban,Moderate,4,Yes,10098.89364
+8,24,Arranged,Secondary,137233,Jain,Rural,Low,3,No,9145.205137
+1,32,Arranged,Primary,105667,Jain,Urban,Low,4,Yes,7524.164085
+22,18,Arranged,Secondary,95071,Muslim,Urban,Moderate,2,No,6953.482481
+17,29,Arranged,Postgraduate,103064,Muslim,Rural,Low,1,No,7385.372318
+7,24,Love,Primary,174823,Hindu,Rural,Moderate,2,No,10956.5021
+25,32,Arranged,Secondary,111511,Other,Urban,Low,4,No,7832.654869
+4,18,Love,Primary,150830,Other,Rural,High,3,No,9813.380157
+36,34,Love,No Education,8178,Jain,Rural,High,4,Yes,1113.358509
+6,34,Love,Secondary,36831,Muslim,Urban,High,3,Yes,3425.755661
+31,20,Arranged,Primary,138248,Sikh,Rural,High,3,No,9195.646002
+19,29,Arranged,Primary,108306,Sikh,Urban,High,0,No,7663.992743
+39,23,Love,Primary,169726,Jain,Urban,Moderate,1,Yes,10717.17695
+27,28,Love,Secondary,162699,Muslim,Rural,High,4,No,10384.21431
+10,20,Love,Graduate,188622,Hindu,Rural,High,3,Yes,11595.74687
+26,25,Arranged,Secondary,117025,Hindu,Urban,High,4,No,8119.98375
+19,31,Love,Postgraduate,180982,Hindu,Urban,High,4,No,11243.345
+39,31,Arranged,Secondary,95417,Sikh,Urban,Low,3,No,6972.364055
+3,27,Love,Primary,194323,Muslim,Urban,High,2,No,11856.35295
+13,19,Love,No Education,171494,Muslim,Urban,High,1,No,10800.3957
+28,31,Love,Secondary,16984,Sikh,Urban,Moderate,1,Yes,1921.900713
+20,26,Arranged,Secondary,94312,Hindu,Rural,Low,0,Yes,6912.001873
+28,20,Arranged,Primary,197458,Hindu,Rural,Moderate,0,No,11998.83304
+8,25,Love,No Education,88291,Jain,Rural,High,0,No,6579.867985
+3,23,Arranged,Secondary,157756,Other,Urban,High,1,No,10147.81205
+13,29,Arranged,No Education,191985,Muslim,Urban,Low,1,No,11749.71533
+28,22,Arranged,No Education,93774,Muslim,Rural,Low,1,No,6882.547991
+25,19,Love,Graduate,157961,Muslim,Urban,Moderate,1,No,10157.6533
+33,33,Arranged,Graduate,103071,Other,Urban,High,2,Yes,7385.746742
+38,22,Arranged,No Education,184971,Christian,Urban,Moderate,0,No,11427.80215
+6,32,Love,Postgraduate,146842,Jain,Urban,Moderate,4,No,9619.050088
+32,29,Love,No Education,175393,Other,Urban,Moderate,0,No,10983.1551
+21,21,Love,Primary,114863,Christian,Urban,High,0,No,8007.742469
+16,32,Love,Secondary,46777,Hindu,Rural,High,4,No,4095.114903
+21,28,Arranged,Postgraduate,51250,Hindu,Urban,Low,1,No,4384.050789
+11,33,Arranged,Primary,78034,Muslim,Urban,High,2,No,6000.420061
+37,23,Arranged,Postgraduate,109940,Sikh,Urban,Moderate,2,No,7750.137371
+36,31,Arranged,Primary,45130,Muslim,Urban,Moderate,0,No,3986.981976
+35,29,Arranged,Secondary,185418,Sikh,Rural,Low,4,No,11448.40887
+19,28,Love,Secondary,138609,Christian,Rural,High,3,Yes,9213.563381
+20,30,Arranged,Graduate,20216,Hindu,Urban,Moderate,1,No,2188.924518
+18,28,Arranged,Primary,89149,Other,Urban,Low,0,No,6627.540416
+14,33,Arranged,Graduate,8009,Sikh,Urban,Low,2,No,1096.121254
+15,32,Love,Primary,94904,Christian,Rural,Moderate,4,No,6944.362885
+31,32,Love,Graduate,165399,Hindu,Rural,Moderate,4,No,10512.57264
+1,21,Arranged,Secondary,150281,Other,Rural,High,0,Yes,9786.706189
+3,28,Love,Postgraduate,184515,Sikh,Rural,Low,3,No,11406.76751
+16,32,Love,Graduate,20029,Muslim,Urban,Moderate,2,No,2173.78617
+23,21,Love,Primary,193069,Muslim,Rural,Low,0,Yes,11799.19796
+11,30,Love,Primary,107171,Muslim,Rural,High,3,No,7603.961393
+12,19,Love,Secondary,119456,Christian,Urban,Moderate,4,Yes,8245.564034
+10,31,Love,Primary,67559,Muslim,Urban,High,1,No,5388.285499
+32,21,Love,No Education,69892,Jain,Rural,Low,2,Yes,5526.589588
+16,33,Arranged,Postgraduate,75409,Hindu,Rural,High,2,Yes,5849.090442
+8,31,Arranged,Graduate,144707,Christian,Rural,High,3,Yes,9514.465022
+38,32,Love,Postgraduate,38065,Other,Rural,Low,0,Yes,3511.090839
+12,20,Arranged,Secondary,125544,Muslim,Urban,High,4,Yes,8557.25477
+24,25,Arranged,Graduate,112340,Hindu,Urban,Low,3,Yes,7876.079484
+28,33,Love,Graduate,38783,Sikh,Rural,Moderate,1,No,3560.419409
+8,27,Arranged,No Education,39152,Muslim,Rural,Low,1,No,3585.680465
+28,21,Love,Secondary,63741,Hindu,Rural,Low,1,No,5159.297334
+36,19,Love,Primary,112049,Jain,Rural,Moderate,3,Yes,7860.845633
+26,34,Love,No Education,187574,Sikh,Rural,Low,4,Yes,11547.6243
+8,30,Arranged,No Education,34092,Jain,Urban,Moderate,2,Yes,3233.695143
+28,21,Arranged,Postgraduate,153725,Other,Urban,Moderate,0,Yes,9953.633392
+28,28,Arranged,Postgraduate,176541,Hindu,Urban,Low,2,No,11036.76863
+37,24,Arranged,Postgraduate,91483,Jain,Rural,High,4,No,6756.638524
+36,29,Love,No Education,126585,Other,Rural,High,2,No,8610.163352
+27,27,Love,Primary,64754,Hindu,Urban,Moderate,3,No,5220.384175
+17,24,Arranged,Graduate,166050,Hindu,Urban,High,1,No,10543.44148
+9,30,Love,Postgraduate,92592,Jain,Rural,High,4,Yes,6817.685948
+33,24,Love,Primary,99543,Hindu,Urban,Low,4,Yes,7196.207804
+20,34,Arranged,Secondary,48169,Muslim,Rural,Moderate,2,No,4185.754324
+13,27,Love,Postgraduate,184359,Hindu,Rural,Moderate,3,No,11399.56842
+28,27,Arranged,Graduate,59745,Christian,Urban,Low,2,No,4915.871268
+29,21,Love,Secondary,115168,Other,Urban,High,2,No,8023.608951
+13,21,Arranged,Secondary,118985,Hindu,Urban,Moderate,4,No,8221.284201
+35,24,Love,Graduate,10543,Christian,Rural,High,2,No,1346.036999
+6,18,Love,Postgraduate,192464,Hindu,Rural,Moderate,1,No,11771.58952
+18,29,Arranged,No Education,26067,Hindu,Urban,Moderate,2,No,2646.471305
+5,30,Arranged,Graduate,56033,Jain,Rural,Moderate,1,Yes,4686.018312
+25,27,Arranged,Graduate,50256,Muslim,Rural,Moderate,4,No,4320.41507
+2,32,Arranged,Graduate,158263,Other,Rural,High,3,No,10172.14525
+10,30,Love,Secondary,91803,Muslim,Urban,High,1,No,6774.272825
+30,26,Love,Primary,123843,Sikh,Rural,High,3,No,8470.561555
+5,26,Arranged,No Education,33992,Jain,Urban,High,3,No,3226.610588
+33,32,Love,Postgraduate,53803,Jain,Urban,Low,1,Yes,4546.079761
+1,27,Arranged,Postgraduate,114975,Muslim,Rural,Moderate,4,No,8013.570089
+18,27,Arranged,Primary,199549,Jain,Urban,Moderate,0,No,12093.54612
+32,25,Love,Graduate,149282,Muslim,Rural,Moderate,3,No,9738.104788
+11,33,Love,No Education,31270,Jain,Urban,Low,3,No,3031.668965
+21,34,Arranged,Postgraduate,198080,Hindu,Urban,High,4,No,12027.03337
+26,22,Arranged,Postgraduate,141269,Muslim,Rural,Moderate,4,No,9345.223818
+25,21,Arranged,Graduate,12452,Muslim,Urban,High,2,Yes,1524.219812
+22,21,Love,Primary,46486,Christian,Urban,High,4,Yes,4076.080618
+27,24,Love,No Education,19859,Jain,Urban,Low,3,Yes,2159.992896
+13,27,Love,Primary,163308,Jain,Rural,Low,1,No,10413.21314
+33,21,Love,Primary,167971,Muslim,Rural,High,0,No,10634.35233
+34,27,Arranged,No Education,37083,Hindu,Urban,Moderate,2,Yes,3443.240498
+35,18,Arranged,No Education,72708,Hindu,Urban,Moderate,1,No,5691.977429
+1,22,Arranged,Postgraduate,116462,Other,Urban,Low,0,No,8090.806365
+21,32,Arranged,Postgraduate,152735,Hindu,Rural,Low,0,No,9905.747158
+6,34,Arranged,No Education,98076,Jain,Rural,Low,0,No,7116.894806
+28,20,Arranged,Secondary,24053,Christian,Urban,Low,1,No,2492.245363
+17,29,Love,Postgraduate,147157,Muslim,Rural,Low,2,No,9634.447906
+5,19,Love,Secondary,166636,Sikh,Rural,Low,2,No,10571.20193
+31,18,Arranged,No Education,94745,Christian,Rural,Low,0,Yes,6935.676372
+5,34,Arranged,Postgraduate,195167,Sikh,Rural,Moderate,1,No,11894.76822
+38,33,Love,Primary,74517,Christian,Urban,Low,0,No,5797.364529
+3,22,Love,No Education,157225,Hindu,Rural,Low,4,No,10122.30569
+23,32,Love,Graduate,141319,Jain,Rural,Moderate,2,No,9347.692584
+37,20,Love,Secondary,146625,Sikh,Urban,Moderate,3,No,9608.437828
+37,24,Arranged,No Education,156883,Christian,Urban,High,0,Yes,10105.8663
+10,28,Arranged,No Education,142207,Jain,Rural,Low,4,No,9391.501048
+10,27,Arranged,Postgraduate,141645,Sikh,Rural,Low,2,Yes,9363.783511
+19,26,Arranged,Postgraduate,84267,Muslim,Urban,Low,1,No,6354.691166
+17,31,Arranged,Postgraduate,143261,Christian,Urban,Low,2,No,9443.408979
+21,30,Love,Graduate,85077,Muslim,Urban,High,1,Yes,6400.232958
+14,19,Arranged,Postgraduate,179718,Hindu,Rural,Moderate,1,No,11184.68136
+9,20,Love,No Education,81623,Muslim,Rural,Moderate,0,No,6205.252764
+1,24,Arranged,Postgraduate,136004,Muslim,Urban,Low,0,No,9084.002572
+13,20,Arranged,Primary,58687,Other,Rural,Low,2,No,4850.737085
+4,27,Arranged,Postgraduate,73312,Christian,Urban,Low,4,No,5727.237906
+1,24,Arranged,Graduate,112615,Hindu,Rural,High,2,No,7890.466536
+32,26,Arranged,Primary,135976,Muslim,Urban,High,3,No,9082.606578
+34,34,Love,No Education,32564,Jain,Urban,Moderate,1,No,3124.856446
+28,28,Love,No Education,33835,Sikh,Rural,Low,1,Yes,3215.477158
+31,24,Love,Secondary,197659,Muslim,Rural,Low,0,Yes,12007.94847
+8,31,Arranged,Primary,12697,Hindu,Rural,Low,4,Yes,1546.566036
+39,21,Arranged,Secondary,85165,Muslim,Rural,Low,0,No,6405.174068
+26,23,Love,Primary,153118,Sikh,Rural,High,3,Yes,9924.282154
+34,27,Arranged,Primary,62823,Hindu,Rural,Moderate,2,No,5103.726246
+3,24,Arranged,Graduate,189442,Christian,Urban,Moderate,2,Yes,11633.35274
+12,30,Love,Secondary,14615,Hindu,Rural,High,4,No,1717.925496
+1,31,Arranged,Graduate,141132,Christian,Urban,Low,0,No,9338.458263
+5,21,Love,Primary,135499,Hindu,Urban,Moderate,0,Yes,9058.813617
+30,25,Arranged,No Education,81436,Sikh,Rural,Moderate,3,No,6194.637448
+30,22,Love,Primary,196591,Sikh,Urban,High,2,No,11959.48724
+17,18,Arranged,Graduate,125562,Hindu,Urban,Low,0,Yes,8558.170559
+23,21,Arranged,Secondary,76117,Muslim,Rural,Moderate,4,Yes,5890.035994
+15,20,Love,Secondary,197230,Sikh,Rural,Low,2,Yes,11988.4903
+37,26,Arranged,Graduate,39782,Christian,Rural,Moderate,3,No,3628.670062
+21,25,Arranged,Secondary,83533,Christian,Urban,High,4,No,6313.326438
+14,18,Love,Postgraduate,194327,Jain,Rural,Low,1,No,11856.53511
+2,23,Arranged,No Education,77684,Other,Rural,High,3,No,5980.318277
+11,26,Love,No Education,192990,Other,Rural,Moderate,4,No,11795.59414
+39,24,Arranged,No Education,84558,Other,Rural,High,0,No,6371.065204
+38,21,Arranged,Secondary,86422,Christian,Urban,High,1,No,6475.612779
+34,30,Arranged,Secondary,161328,Jain,Rural,High,3,No,10318.83021
+38,34,Arranged,Primary,166077,Other,Urban,Moderate,0,Yes,10544.72109
+34,19,Love,Primary,11638,Other,Rural,Low,1,Yes,1449.15674
+18,22,Arranged,No Education,42419,Hindu,Urban,High,2,Yes,3806.779571
+30,29,Love,Postgraduate,38377,Hindu,Urban,Low,0,Yes,3532.554839
+15,25,Arranged,Primary,111244,Hindu,Urban,Moderate,4,No,7818.65148
+27,23,Arranged,Primary,179188,Muslim,Rural,Low,3,Yes,11160.05235
+34,25,Arranged,Secondary,172706,Other,Urban,High,1,No,10857.3181
+38,20,Arranged,Postgraduate,28382,Muslim,Rural,High,0,Yes,2820.061922
+33,29,Love,No Education,192135,Jain,Rural,High,2,Yes,11756.56677
+24,20,Love,Primary,158466,Christian,Rural,High,3,Yes,10181.88259
+15,23,Love,Postgraduate,72789,Other,Rural,High,3,No,5696.710371
+30,19,Love,Postgraduate,115634,Christian,Rural,High,0,No,8047.830288
+17,29,Arranged,No Education,136936,Hindu,Urban,Moderate,2,No,9130.427718
+5,19,Love,Postgraduate,104572,Other,Rural,Moderate,1,No,7465.885687
+29,23,Love,Postgraduate,176294,Sikh,Urban,Moderate,0,No,11025.2408
+4,34,Arranged,Postgraduate,149738,Muslim,Urban,Low,1,No,9760.299414
+10,20,Arranged,Primary,128664,Muslim,Urban,Low,3,No,8715.499161
+17,19,Arranged,No Education,157027,Other,Urban,Moderate,1,No,10112.78926
+10,25,Arranged,Postgraduate,115674,Hindu,Urban,Low,2,Yes,8049.908217
+17,29,Love,Postgraduate,108533,Muslim,Urban,Low,4,No,7675.97982
+20,21,Love,Primary,86845,Hindu,Urban,High,2,No,6499.257922
+24,22,Arranged,No Education,74590,Jain,Rural,High,1,Yes,5801.603582
+5,30,Arranged,Secondary,132775,Christian,Urban,Low,0,No,8922.529171
+34,32,Arranged,Primary,71471,Sikh,Rural,Low,3,Yes,5619.530478
+6,33,Love,No Education,48298,Christian,Urban,Moderate,4,No,4194.120206
+2,27,Love,Postgraduate,199180,Christian,Urban,Low,0,No,12076.85042
+13,33,Arranged,No Education,53924,Jain,Urban,High,0,No,4553.710111
+11,29,Arranged,No Education,152781,Muslim,Urban,Low,2,No,9907.973915
+23,34,Love,No Education,14726,Sikh,Rural,Moderate,1,No,1727.661352
+16,33,Arranged,Secondary,196896,Muslim,Rural,High,2,No,11973.33362
+31,29,Arranged,No Education,45542,Other,Rural,High,1,No,4014.124181
+11,25,Love,Secondary,156317,Christian,Urban,High,2,No,10078.63961
+16,20,Arranged,Postgraduate,39753,Other,Urban,High,0,No,3626.694987
+8,33,Love,Secondary,84788,Hindu,Urban,Low,3,No,6383.996771
+4,30,Arranged,Postgraduate,26316,Christian,Rural,Moderate,1,No,2665.324945
+4,25,Arranged,Postgraduate,89698,Muslim,Urban,Low,4,No,6657.983026
+25,22,Love,Secondary,20960,Christian,Rural,Low,4,No,2248.806645
+3,25,Love,Primary,35791,Hindu,Rural,High,0,No,3353.271745
+32,29,Arranged,Graduate,30216,Jain,Urban,Moderate,2,No,2955.040507
+3,18,Love,No Education,168539,Other,Urban,High,2,Yes,10661.18217
+27,23,Arranged,Graduate,69427,Other,Rural,Low,0,No,5499.118259
+29,25,Arranged,No Education,117470,Muslim,Rural,Low,4,Yes,8143.020611
+32,24,Love,No Education,198119,Christian,Rural,High,4,Yes,12028.80081
+19,18,Arranged,Postgraduate,78290,Muslim,Urban,Low,2,No,6015.108598
+21,33,Arranged,No Education,52014,Jain,Urban,Low,1,No,4432.749248
+5,29,Love,No Education,140150,Christian,Urban,High,3,Yes,9289.914655
+18,23,Love,Secondary,55519,Christian,Urban,Low,1,Yes,4653.890683
+28,19,Arranged,Graduate,9042,Muslim,Urban,Moderate,4,No,1200.121604
+22,31,Love,Secondary,54052,Muslim,Urban,High,1,Yes,4561.77716
+21,21,Love,No Education,19389,Hindu,Rural,Moderate,3,Yes,2121.701496
+6,18,Love,Postgraduate,100961,Jain,Rural,Low,1,No,7272.590258
+1,30,Love,Secondary,73111,Hindu,Rural,Low,1,Yes,5715.512084
+5,19,Arranged,Secondary,110058,Other,Urban,High,1,No,7756.345718
+12,26,Arranged,Primary,98715,Christian,Rural,Low,1,No,7151.478921
+26,19,Arranged,No Education,55733,Muslim,Urban,High,0,Yes,4667.275906
+34,26,Love,Postgraduate,39754,Christian,Urban,High,4,Yes,3626.763099
+14,18,Love,Secondary,154696,Christian,Rural,High,3,No,10000.52466
+26,28,Love,Secondary,90886,Sikh,Urban,High,4,No,6723.69763
+27,20,Love,Postgraduate,162753,Other,Rural,High,0,No,10386.78675
+9,21,Love,No Education,94524,Sikh,Rural,Moderate,0,Yes,6923.59652
+26,23,Love,Primary,86006,Christian,Urban,High,0,No,6452.330275
+22,20,Love,Secondary,29704,Muslim,Rural,Moderate,0,Yes,2917.572836
+30,28,Arranged,Primary,99913,Christian,Rural,Low,1,Yes,7216.16481
+17,32,Arranged,Graduate,99108,Other,Rural,High,4,No,7172.720752
+26,22,Love,No Education,12493,Sikh,Rural,Low,2,No,1527.9671
+36,27,Love,Graduate,74639,Muslim,Urban,High,3,No,5804.448383
+1,29,Love,Graduate,59383,Christian,Rural,Moderate,0,No,4893.618467
+8,32,Arranged,Graduate,139066,Jain,Rural,Moderate,4,No,9236.228524
+35,34,Arranged,No Education,52234,Other,Rural,Moderate,0,No,4446.73863
+15,27,Love,No Education,183363,Other,Urban,Low,0,No,11353.56851
+22,23,Love,Postgraduate,133674,Jain,Rural,High,0,No,8967.584774
+14,30,Arranged,Primary,10594,Christian,Urban,Low,0,No,1350.89831
+26,20,Arranged,Primary,12371,Other,Rural,Moderate,0,No,1516.807416
+28,27,Arranged,Postgraduate,52315,Muslim,Rural,Low,3,No,4451.885499
+23,31,Arranged,Postgraduate,132251,Christian,Rural,Moderate,4,No,8896.231929
+14,23,Love,Graduate,84526,Christian,Urban,Moderate,0,No,6369.265323
+24,20,Arranged,Postgraduate,152698,Sikh,Urban,Moderate,0,No,9903.955946
+2,33,Arranged,Secondary,91005,Other,Urban,High,0,No,6730.268107
+26,24,Love,Primary,110573,Other,Urban,High,0,Yes,7783.421734
+14,31,Arranged,Postgraduate,143202,Jain,Urban,Moderate,1,No,9440.505882
+7,26,Arranged,Secondary,142900,Sikh,Urban,Low,1,No,9425.64121
+3,32,Arranged,Secondary,62514,Sikh,Rural,Low,2,Yes,5084.974707
+23,20,Love,Secondary,188736,Other,Urban,High,0,No,11600.97748
+18,19,Arranged,Secondary,153955,Christian,Rural,Moderate,2,No,9964.747264
+38,19,Love,Graduate,179131,Sikh,Urban,Low,3,Yes,11157.40247
+35,20,Love,Secondary,179004,Jain,Urban,Moderate,2,Yes,11151.49759
+15,31,Arranged,Graduate,197341,Sikh,Urban,Low,4,Yes,11993.52596
+25,27,Arranged,Graduate,80986,Jain,Rural,High,1,Yes,6169.067184
+37,19,Arranged,Secondary,90959,Sikh,Urban,Moderate,1,No,6727.728518
+28,18,Arranged,Primary,7035,Jain,Urban,Moderate,0,No,994.8928664
+10,21,Love,Secondary,114767,Sikh,Rural,Low,0,No,8002.746218
+39,31,Arranged,Secondary,176817,Sikh,Rural,Low,3,No,11049.64508
+17,18,Arranged,Secondary,22241,Muslim,Rural,Low,3,No,2350.665073
+39,31,Arranged,Primary,57975,Jain,Rural,Moderate,4,Yes,4806.736211
+22,33,Love,No Education,159226,Jain,Urban,High,0,No,10218.30958
+26,31,Arranged,No Education,161697,Jain,Rural,High,0,No,10336.44194
+25,20,Arranged,Graduate,181022,Hindu,Urban,Low,3,Yes,11245.19974
+17,20,Love,Graduate,61396,Sikh,Urban,High,3,Yes,5016.931695
+13,26,Love,Primary,123920,Jain,Rural,Low,3,No,8474.492439
+20,23,Arranged,Postgraduate,149403,Other,Urban,High,1,Yes,9743.995825
+25,30,Arranged,No Education,199999,Hindu,Rural,Moderate,2,Yes,12113.89615
+4,19,Arranged,Graduate,91226,Muslim,Urban,Low,2,No,6742.464643
+10,25,Arranged,No Education,89719,Jain,Rural,High,0,No,6659.146557
+3,19,Arranged,Primary,68014,Jain,Rural,Moderate,1,No,5415.352552
+18,21,Love,Primary,44346,Hindu,Rural,High,3,No,3935.158306
+36,32,Love,Postgraduate,75411,Sikh,Rural,Moderate,0,No,5849.206244
+22,21,Arranged,Postgraduate,190550,Other,Rural,Moderate,1,Yes,11684.10101
+34,30,Arranged,Primary,148326,Muslim,Rural,High,4,Yes,9691.518024
+8,29,Love,Graduate,191806,Jain,Urban,High,1,Yes,11741.53749
+19,30,Arranged,No Education,164693,Sikh,Urban,Moderate,0,Yes,10479.06098
+37,31,Arranged,Secondary,81441,Other,Urban,Moderate,2,Yes,6194.921361
+6,23,Arranged,Postgraduate,51121,Other,Rural,Moderate,3,No,4375.810029
+26,28,Arranged,Secondary,65197,Muslim,Urban,Low,4,No,5247.022041
+34,19,Arranged,Graduate,89577,Christian,Rural,Moderate,1,Yes,6651.277523
+6,22,Love,Postgraduate,99634,Other,Urban,Low,0,No,7201.117891
+37,19,Arranged,Secondary,178503,Christian,Urban,Moderate,0,No,11128.19313
+33,27,Arranged,Graduate,105211,Other,Rural,Low,3,No,7499.913431
+22,19,Arranged,No Education,140909,Muslim,Urban,Moderate,0,Yes,9327.442152
+21,28,Love,Graduate,185066,Hindu,Urban,Moderate,0,No,11432.18271
+6,32,Love,Postgraduate,148687,Muslim,Urban,Moderate,3,Yes,9709.118813
+6,26,Love,Primary,6466,Muslim,Rural,High,4,No,934.1182442
+4,26,Love,No Education,35771,Hindu,Urban,High,2,No,3351.87263
+30,20,Arranged,Secondary,88886,Hindu,Rural,Moderate,2,No,6612.939959
+11,26,Love,Postgraduate,70911,Sikh,Urban,Low,1,Yes,5586.628736
+30,31,Arranged,Primary,156818,Other,Urban,Low,4,No,10102.74083
+31,24,Arranged,Graduate,93422,Sikh,Urban,Moderate,1,Yes,6863.253852
+24,33,Love,Primary,196811,Hindu,Urban,High,2,No,11969.47534
+9,33,Love,Postgraduate,78369,Christian,Rural,Low,3,No,6019.638927
+3,18,Love,Postgraduate,6893,Christian,Urban,High,0,No,979.8465795
+31,21,Love,Primary,35573,Muslim,Rural,Low,2,No,3338.010657
+37,21,Love,Graduate,101907,Jain,Rural,Moderate,4,No,7323.396432
+36,24,Arranged,Primary,176946,Muslim,Urban,High,2,No,11055.66168
+24,25,Love,Postgraduate,104956,Muslim,Urban,Low,4,Yes,7486.340588
+31,34,Love,Postgraduate,123580,Jain,Rural,Moderate,4,No,8457.130609
+6,22,Love,Secondary,169439,Other,Rural,Moderate,4,No,10703.64732
+2,24,Arranged,Secondary,157271,Hindu,Urban,Moderate,1,Yes,10124.51615
+20,21,Love,No Education,96404,Christian,Urban,High,3,No,7026.13052
+28,23,Arranged,Postgraduate,62724,Muslim,Urban,High,2,No,5097.721024
+11,24,Love,Secondary,91133,Jain,Urban,Moderate,3,No,6737.333079
+4,22,Love,Primary,172477,Sikh,Urban,High,0,No,10846.57075
+15,20,Arranged,Graduate,20989,Muslim,Rural,Low,2,No,2251.129733
+6,24,Love,Primary,33931,Christian,Urban,Moderate,3,Yes,3222.286413
+30,31,Arranged,Graduate,14290,Hindu,Urban,Moderate,3,No,1689.310971
+38,24,Arranged,Secondary,174439,Muslim,Rural,High,0,No,10938.53396
+2,22,Arranged,No Education,126136,Muslim,Urban,Moderate,4,No,8587.356621
+15,22,Love,Primary,84878,Other,Urban,Low,2,Yes,6389.054526
+11,19,Love,Primary,95477,Jain,Rural,High,2,No,6975.636547
+8,23,Love,Primary,131299,Sikh,Urban,High,0,Yes,8848.387502
+26,32,Arranged,Graduate,166205,Sikh,Rural,Moderate,4,Yes,10550.78667
+5,27,Love,Secondary,110686,Hindu,Urban,Moderate,2,Yes,7789.358402
+6,24,Arranged,Primary,163124,Christian,Urban,Moderate,2,Yes,10404.45449
+26,22,Love,Primary,112286,Hindu,Urban,High,2,No,7873.253341
+4,18,Arranged,No Education,45475,Muslim,Rural,Moderate,4,Yes,4009.714534
+19,30,Arranged,No Education,87666,Muslim,Rural,Low,0,No,6545.067568
+20,30,Arranged,Secondary,101622,Sikh,Rural,Moderate,2,Yes,7308.102774
+33,22,Love,Secondary,193728,Christian,Rural,Moderate,3,No,11829.24566
+20,30,Arranged,Postgraduate,140705,Jain,Urban,High,4,Yes,9317.360761
+12,21,Arranged,No Education,153376,Christian,Rural,Moderate,1,No,9936.761239
+1,34,Arranged,Postgraduate,112573,Muslim,Rural,High,0,No,7888.269818
+26,20,Arranged,Graduate,51546,Jain,Rural,Moderate,3,Yes,4402.939962
+14,34,Arranged,Postgraduate,12008,Christian,Urban,Low,2,No,1483.436085
+38,28,Arranged,Primary,53291,Christian,Urban,Low,1,No,4513.744318
+37,21,Love,Postgraduate,163477,Jain,Rural,High,0,No,10421.25557
+11,19,Love,Secondary,41386,Muslim,Rural,High,4,Yes,3737.352636
+36,33,Arranged,Graduate,95909,Christian,Urban,Moderate,1,No,6999.183121
+13,25,Love,Primary,156899,Jain,Rural,Moderate,1,No,10106.6356
+3,20,Love,Postgraduate,38040,Other,Rural,Low,3,No,3509.36904
+33,26,Arranged,Graduate,65354,Other,Rural,Moderate,0,No,5256.451518
+6,23,Arranged,Graduate,83543,Muslim,Rural,Low,3,Yes,6313.890608
+10,27,Arranged,Primary,23157,Jain,Urban,High,3,Yes,2422.588009
+5,27,Love,Postgraduate,40315,Other,Urban,Moderate,2,No,3664.905889
+23,30,Arranged,Graduate,40932,Jain,Urban,High,4,No,3706.701038
+10,34,Love,Graduate,157236,Christian,Rural,Moderate,1,Yes,10122.8343
+2,26,Arranged,No Education,150486,Muslim,Rural,Low,0,No,9796.669301
+13,34,Love,Graduate,150399,Other,Urban,High,4,No,9792.441475
+2,26,Arranged,No Education,118880,Christian,Urban,High,4,No,8215.868178
+20,26,Arranged,Postgraduate,137018,Hindu,Urban,Moderate,0,No,9134.508491
+1,18,Love,Postgraduate,19693,Hindu,Rural,High,4,No,2146.495235
+37,19,Love,Postgraduate,32241,Muslim,Urban,Low,2,No,3101.684971
+9,33,Love,Secondary,120194,Other,Rural,High,4,No,8283.558827
+17,18,Love,Postgraduate,100790,Other,Rural,High,2,No,7263.393616
+9,27,Love,Graduate,151612,Other,Urban,Moderate,1,Yes,9851.33229
+11,25,Love,Primary,77255,Jain,Urban,High,1,No,5955.647864
+15,28,Arranged,No Education,177275,Christian,Rural,Moderate,3,Yes,11071.0013
+24,19,Love,Secondary,161153,Other,Urban,Moderate,2,No,10310.4742
+38,25,Arranged,Postgraduate,197933,Christian,Urban,High,1,Yes,12020.37069
+35,25,Arranged,Postgraduate,16350,Muslim,Rural,Low,4,Yes,1868.062416
+30,34,Love,Primary,191584,Other,Rural,Moderate,0,Yes,11731.39246
+31,32,Arranged,Primary,61809,Muslim,Rural,High,0,Yes,5042.103757
+5,34,Love,Secondary,106894,Other,Rural,Moderate,2,No,7589.286135
+14,30,Love,No Education,102557,Hindu,Rural,Low,3,No,7358.236187
+11,22,Arranged,Postgraduate,178904,Sikh,Urban,Low,4,No,11146.84732
+9,29,Arranged,Secondary,164441,Muslim,Rural,Moderate,2,No,10467.09049
+34,18,Love,Graduate,36728,Other,Rural,Low,0,No,3418.600351
+12,22,Love,Graduate,22576,Sikh,Rural,High,2,Yes,2377.054365
+35,25,Arranged,Secondary,165073,Muslim,Urban,High,4,No,10497.10294
+35,30,Arranged,Postgraduate,88384,Jain,Rural,Moderate,1,No,6585.040937
+1,25,Arranged,Secondary,5390,Other,Rural,Low,4,Yes,815.2991698
+22,28,Arranged,Postgraduate,50436,Jain,Rural,High,1,No,4331.962145
+29,18,Love,Primary,16569,Hindu,Urban,High,1,No,1886.71844
+8,30,Love,Secondary,149101,Other,Rural,High,1,Yes,9729.290312
+11,20,Love,Postgraduate,27490,Hindu,Rural,Moderate,2,No,2753.616967
+37,34,Love,Secondary,50875,Sikh,Rural,Moderate,0,No,4360.080452
+14,22,Arranged,Secondary,10867,Muslim,Urban,High,2,Yes,1376.820606
+30,25,Arranged,Postgraduate,85820,Christian,Urban,High,0,Yes,6441.911072
+35,31,Love,Postgraduate,104515,Hindu,Urban,Low,4,Yes,7462.84779
+21,21,Love,No Education,14121,Christian,Urban,Low,3,No,1674.36628
+37,28,Love,Secondary,6539,Christian,Rural,Low,4,Yes,941.9889995
+5,32,Love,Graduate,153099,Muslim,Rural,Moderate,2,No,9923.36294
+19,24,Love,Secondary,132402,Sikh,Urban,High,2,No,8903.812658
+14,28,Love,Secondary,79229,Muslim,Urban,Moderate,0,No,6068.881803
+26,22,Love,Postgraduate,144993,Other,Rural,High,2,No,9528.497603
+4,22,Love,Secondary,55435,Hindu,Rural,Low,1,No,4648.633095
+25,25,Love,Secondary,146382,Christian,Urban,Low,2,No,9596.549322
+25,27,Arranged,Graduate,68965,Muslim,Urban,Low,0,No,5471.777901
+18,23,Love,Postgraduate,116048,Muslim,Urban,Low,0,No,8069.32805
+8,32,Arranged,Secondary,101444,Muslim,Urban,High,1,Yes,7298.545426
+39,33,Arranged,Primary,74922,Hindu,Rural,Low,0,No,5820.869306
+14,34,Love,No Education,102799,Sikh,Urban,High,3,No,7371.192974
+32,25,Love,Graduate,98948,Muslim,Urban,High,4,No,7164.075261
+38,25,Arranged,Secondary,148314,Hindu,Rural,Moderate,2,No,9690.932769
+33,26,Arranged,Primary,13947,Christian,Rural,Low,3,No,1658.93195
+23,19,Love,Secondary,197888,Other,Rural,Low,2,No,12018.33085
+15,32,Arranged,Secondary,53785,Jain,Rural,Moderate,3,No,4544.944296
+33,20,Love,Postgraduate,124963,Hindu,Rural,High,2,Yes,8527.677213
+25,34,Love,Postgraduate,5507,Jain,Urban,Low,1,No,828.4928189
+17,21,Love,Postgraduate,163223,Muslim,Urban,High,0,No,10409.16734
+33,21,Arranged,Primary,16618,Muslim,Urban,Moderate,0,No,1890.884032
+2,31,Arranged,Secondary,79286,Hindu,Rural,High,1,No,6072.14077
+14,26,Love,No Education,21122,Jain,Urban,Low,3,No,2261.773488
+39,26,Arranged,Graduate,143426,Muslim,Rural,High,4,No,9451.526198
+6,27,Arranged,Postgraduate,114598,Christian,Urban,High,3,No,7993.948158
+6,21,Arranged,Postgraduate,167051,Sikh,Urban,Low,0,Yes,10590.84665
+3,29,Arranged,Secondary,91436,Sikh,Rural,Low,4,Yes,6754.047169
+7,25,Arranged,Secondary,188846,Muslim,Rural,High,2,No,11606.02381
+8,19,Arranged,Primary,141109,Jain,Urban,High,4,Yes,9337.322276
+15,30,Arranged,Primary,33633,Other,Urban,Moderate,3,No,3201.133318
+29,33,Love,Postgraduate,29495,Muslim,Urban,Low,1,Yes,2902.231423
+33,19,Arranged,Secondary,69550,Other,Urban,High,2,No,5506.389397
+30,28,Arranged,No Education,41483,Other,Urban,Low,3,No,3743.890462
+39,27,Arranged,Graduate,118181,Jain,Rural,Moderate,2,Yes,8179.781944
+27,32,Arranged,Secondary,39069,Other,Rural,High,4,Yes,3580.003723
+36,34,Arranged,Secondary,143442,Christian,Rural,High,0,Yes,9452.313196
+29,25,Arranged,Primary,124873,Jain,Rural,High,3,No,8523.092374
+38,26,Arranged,Graduate,121843,Muslim,Urban,Low,1,Yes,8368.242033
+33,25,Arranged,Postgraduate,76947,Christian,Urban,Moderate,4,Yes,5937.914338
+37,31,Love,Secondary,175205,Hindu,Rural,Low,3,No,10974.36672
+27,29,Arranged,Postgraduate,100761,Sikh,Urban,High,1,No,7261.833559
+33,31,Arranged,Secondary,118753,Muslim,Rural,Moderate,3,No,8209.315748
+4,34,Arranged,Postgraduate,136764,Muslim,Urban,High,4,Yes,9121.866034
+22,20,Arranged,Graduate,33926,Muslim,Urban,High,3,No,3221.931885
+2,24,Love,Primary,104782,Christian,Urban,Low,2,No,7477.074317
+10,34,Love,Graduate,109700,Hindu,Rural,High,4,No,7737.505006
+5,29,Love,No Education,78984,Jain,Rural,Moderate,3,No,6054.867183
+10,26,Love,Primary,179462,Hindu,Rural,High,0,No,11172.78739
+33,32,Love,Graduate,54593,Christian,Rural,High,3,No,4595.819706
+38,30,Love,No Education,80609,Muslim,Urban,Low,2,Yes,6147.617228
+13,25,Love,Secondary,10209,Sikh,Urban,Moderate,1,No,1314.05094
+31,31,Love,Secondary,131700,Muslim,Urban,Low,1,Yes,8868.55115
+36,25,Love,Postgraduate,142605,Jain,Urban,High,1,No,9411.113386
+24,31,Love,Primary,91597,Other,Rural,Low,0,No,6762.922535
+15,24,Love,Secondary,12211,Sikh,Urban,Low,2,No,1502.129339
+29,29,Love,Primary,14927,Muslim,Urban,Low,4,No,1745.243933
+8,28,Love,Secondary,122333,Sikh,Urban,Low,1,No,8393.349469
+5,28,Love,Postgraduate,160666,Other,Rural,High,2,Yes,10287.20847
+29,30,Love,Graduate,81382,Hindu,Rural,High,3,No,6191.570913
+4,19,Love,Postgraduate,144005,Christian,Rural,Moderate,0,No,9479.991543
+12,32,Arranged,No Education,108780,Muslim,Urban,Low,2,No,7689.015805
+2,32,Love,Secondary,45696,Jain,Rural,Low,2,No,4024.253556
+27,29,Arranged,No Education,72616,Hindu,Urban,Moderate,4,Yes,5686.600119
+31,30,Love,No Education,142161,Muslim,Urban,Low,2,No,9389.233398
+36,28,Love,Primary,192620,Hindu,Urban,Moderate,4,No,11778.7105
+36,22,Arranged,Secondary,162195,Jain,Rural,High,0,No,10360.19445
+26,18,Love,No Education,143869,Muslim,Rural,Moderate,0,No,9473.307995
+27,20,Arranged,Graduate,55013,Other,Urban,Low,3,No,4622.189309
+5,24,Arranged,No Education,144418,Other,Urban,Moderate,4,No,9500.278098
+20,29,Arranged,Graduate,169744,Jain,Rural,High,4,No,10718.0253
+11,32,Love,Primary,153725,Sikh,Rural,Low,1,No,9953.633392
+10,22,Love,No Education,54556,Jain,Rural,High,1,No,4593.494207
+38,32,Love,Postgraduate,128723,Sikh,Urban,High,3,Yes,8718.48216
+6,25,Arranged,Primary,31140,Muslim,Urban,Moderate,0,No,3022.253477
+8,27,Arranged,Graduate,6184,Sikh,Urban,High,1,Yes,903.4984279
+23,33,Love,Primary,170565,Muslim,Rural,Low,2,Yes,10756.69548
+26,25,Love,No Education,180220,Muslim,Rural,High,0,No,11207.99222
+12,18,Love,Secondary,160918,Christian,Rural,High,2,No,10299.24964
+26,29,Love,Secondary,116361,Muslim,Urban,Moderate,4,No,8085.568275
+13,22,Love,Graduate,158267,Sikh,Urban,High,0,Yes,10172.33715
+18,20,Arranged,Graduate,10606,Christian,Rural,Moderate,3,No,1352.041284
+25,18,Arranged,Secondary,140028,Christian,Urban,Moderate,4,No,9283.877764
+33,21,Arranged,Graduate,21555,Muslim,Rural,Low,4,No,2296.308718
+12,25,Love,Primary,95385,Jain,Urban,Low,2,Yes,6970.618512
+36,20,Arranged,Postgraduate,154762,Jain,Rural,Low,4,No,10003.7092
+4,27,Arranged,Postgraduate,63502,Other,Urban,Low,1,No,5144.849142
+5,19,Arranged,Primary,184921,Christian,Urban,Moderate,0,No,11425.49636
+37,28,Arranged,Postgraduate,162419,Muslim,Rural,High,1,No,10370.87228
+8,27,Arranged,No Education,108844,Jain,Rural,Low,2,No,7692.392324
+28,31,Love,Primary,96321,Muslim,Rural,Low,2,Yes,7021.614521
+31,24,Arranged,Graduate,54056,Muslim,Rural,Low,0,Yes,4562.029177
+9,19,Love,Primary,199923,Christian,Rural,High,4,Yes,12110.46007
+29,26,Love,Secondary,103234,Other,Urban,Low,3,No,7394.463632
+14,33,Love,Graduate,46850,Christian,Rural,High,2,No,4099.885108
+22,30,Love,Secondary,32843,Hindu,Rural,Moderate,0,No,3144.824535
+11,26,Love,Graduate,67320,Jain,Rural,Moderate,3,No,5374.049343
+23,21,Arranged,Postgraduate,34793,Jain,Urban,Moderate,4,No,3283.211004
+1,27,Arranged,Primary,175588,Jain,Rural,High,2,No,10992.26819
+37,29,Love,No Education,153929,Sikh,Rural,Low,0,No,9963.491125
+21,34,Love,Graduate,24627,Muslim,Rural,Low,0,No,2536.523322
+26,31,Love,Graduate,66822,Christian,Urban,Low,0,No,5344.344446
+36,31,Arranged,Secondary,188320,Jain,Urban,Low,2,Yes,11581.88646
+23,19,Love,Postgraduate,60798,Hindu,Rural,Low,3,No,4980.407724
+1,28,Arranged,Secondary,180188,Jain,Urban,High,0,Yes,11206.50676
+15,33,Love,Secondary,80318,Other,Rural,Moderate,4,Yes,6131.04296
+21,23,Arranged,Postgraduate,109186,Muslim,Urban,Low,0,No,7710.427074
+9,22,Love,No Education,92902,Muslim,Rural,Moderate,3,No,6834.717361
+9,21,Arranged,Secondary,164629,Christian,Urban,High,2,No,10476.02129
+10,32,Love,Secondary,76334,Sikh,Rural,High,0,Yes,5902.566317
+26,21,Arranged,Graduate,111719,Christian,Rural,Low,0,No,7843.557983
+35,27,Arranged,Postgraduate,128099,Jain,Urban,High,4,Yes,8686.915555
+25,20,Arranged,Primary,178686,Other,Rural,Moderate,4,No,11136.70745
+26,22,Arranged,No Education,17720,Hindu,Rural,Low,0,Yes,1983.765636
+11,23,Arranged,No Education,62608,Christian,Rural,Low,0,Yes,5090.681542
+38,25,Arranged,Postgraduate,112449,Sikh,Rural,Moderate,4,No,7881.783056
+2,24,Arranged,Graduate,107828,Christian,Urban,Low,3,No,7638.730366
+7,27,Love,Graduate,131613,Muslim,Rural,Low,1,No,8864.177818
+18,23,Love,Postgraduate,77095,Jain,Urban,Moderate,1,No,5946.437886
+27,31,Love,Graduate,110924,Jain,Urban,Low,0,No,7801.857153
+17,34,Arranged,Primary,171964,Jain,Rural,High,2,Yes,10822.48164
+24,24,Arranged,Postgraduate,111975,Jain,Rural,Moderate,1,Yes,7856.970133
+25,21,Arranged,Secondary,82242,Hindu,Urban,Low,3,No,6240.347262
+7,31,Arranged,Secondary,121041,Sikh,Rural,Moderate,1,Yes,8327.092461
+6,20,Arranged,Primary,131202,Jain,Urban,Low,0,No,8843.507666
+24,22,Love,Primary,82606,Sikh,Rural,Low,3,Yes,6260.953116
+33,33,Love,Graduate,128769,Other,Rural,Moderate,2,No,8720.807647
+29,21,Love,Primary,123542,Jain,Rural,Low,4,No,8455.189417
+22,19,Love,Primary,111438,Christian,Urban,High,4,No,7828.827073
+26,34,Arranged,Secondary,5924,Jain,Urban,Low,0,No,874.9520812
+28,31,Arranged,Graduate,56322,Muslim,Rural,Moderate,1,No,4704.049438
+21,30,Arranged,Primary,162550,Hindu,Urban,High,0,No,10377.11517
+7,29,Love,Primary,76042,Christian,Urban,High,4,No,5885.703131
+17,23,Arranged,Graduate,51418,Christian,Rural,Low,2,Yes,4394.775057
+20,21,Love,Postgraduate,198289,Muslim,Urban,Moderate,4,No,12036.504
+20,33,Arranged,Graduate,105699,Jain,Rural,Low,3,No,7525.864888
+22,30,Arranged,Secondary,95140,Hindu,Rural,Low,4,No,6957.249271
+28,21,Love,Postgraduate,16781,Christian,Rural,Moderate,4,Yes,1904.718653
+7,34,Arranged,No Education,141587,Hindu,Urban,Moderate,3,Yes,9360.921396
+1,18,Arranged,Graduate,122358,Christian,Rural,Low,1,No,8394.629776
+32,34,Love,Secondary,41133,Jain,Rural,High,4,No,3720.282043
+13,32,Arranged,Postgraduate,102628,Other,Urban,Low,0,No,7362.038362
+30,28,Love,Graduate,81946,Christian,Urban,High,4,No,6223.573793
+23,30,Arranged,Primary,90058,Other,Urban,Low,0,Yes,6677.91973
+19,18,Arranged,Graduate,145167,Christian,Urban,Moderate,3,No,9537.031472
+32,34,Arranged,No Education,156542,Sikh,Rural,High,4,Yes,10089.46593
+30,23,Arranged,Graduate,48129,Jain,Urban,Moderate,3,No,4183.159098
+29,21,Arranged,Postgraduate,13531,Muslim,Urban,Moderate,3,Yes,1621.831705
+29,33,Arranged,Postgraduate,42038,Other,Urban,Moderate,1,No,3781.2234
+30,32,Arranged,Graduate,92939,Muslim,Urban,Moderate,4,Yes,6836.749179
+16,32,Arranged,Postgraduate,47674,Jain,Rural,Moderate,0,Yes,4153.599748
+19,23,Love,Primary,132572,Muslim,Urban,Low,0,Yes,8912.344629
+18,32,Love,Graduate,34831,Jain,Rural,High,4,No,3285.887903
+1,31,Arranged,Primary,62174,Muslim,Urban,Low,1,No,5064.314753
+14,28,Arranged,Primary,16279,Other,Rural,Low,1,No,1862.000537
+2,24,Love,Secondary,174292,Sikh,Rural,Low,1,No,10931.65287
+28,26,Arranged,Graduate,65610,Muslim,Urban,Moderate,0,No,5271.814658
+30,33,Arranged,Postgraduate,188791,Other,Rural,Low,3,No,11603.50074
+38,22,Love,Primary,58051,Christian,Urban,High,1,No,4811.439443
+4,27,Arranged,Secondary,61652,Jain,Rural,Low,0,No,5032.539759
+1,20,Arranged,Graduate,70524,Hindu,Rural,Moderate,0,No,5563.852767
+8,30,Love,Graduate,11470,Hindu,Rural,High,3,No,1433.501084
+29,28,Arranged,No Education,177870,Jain,Urban,High,4,No,11098.72483
+39,34,Arranged,No Education,58473,Sikh,Rural,High,4,No,4837.52641
+3,30,Love,Primary,155952,Muslim,Urban,High,1,No,10061.06849
+32,23,Arranged,No Education,49439,Sikh,Rural,Low,1,No,4267.871529
+10,34,Love,Primary,19308,Hindu,Rural,Moderate,3,Yes,2115.078677
+10,30,Arranged,Postgraduate,96563,Other,Rural,High,1,Yes,7034.778897
+19,27,Arranged,Primary,40081,Jain,Rural,High,3,Yes,3649.012537
+34,20,Love,No Education,186455,Jain,Rural,Moderate,0,Yes,11496.16615
+33,31,Love,Postgraduate,14837,Sikh,Rural,Low,1,No,1737.378609
+23,22,Arranged,No Education,188223,Other,Urban,High,0,No,11577.43341
+28,22,Love,Primary,123128,Sikh,Urban,Low,2,No,8434.030813
+32,34,Love,Secondary,172896,Muslim,Urban,Low,3,No,10866.23238
+7,27,Arranged,Graduate,169145,Christian,Rural,Low,2,No,10689.78168
+29,22,Arranged,No Education,117651,Other,Urban,Low,1,No,8152.384324
+8,21,Arranged,Primary,102624,Christian,Rural,High,0,No,7361.824172
+1,23,Love,Postgraduate,162371,Muslim,Urban,High,1,No,10368.58449
+3,21,Love,No Education,194933,Christian,Urban,Low,2,Yes,11884.12177
+24,24,Love,No Education,35063,Hindu,Rural,Low,1,No,3302.215043
+23,24,Love,Graduate,74453,Christian,Rural,Moderate,4,No,5793.647232
+8,20,Arranged,Primary,107166,Muslim,Urban,Moderate,2,No,7603.696582
+37,18,Love,Secondary,19506,Christian,Urban,Moderate,1,No,2131.255414
+3,21,Arranged,Postgraduate,118604,Jain,Urban,High,0,No,8201.625985
+33,23,Love,Primary,31026,Sikh,Urban,Moderate,1,Yes,3013.98861
+28,26,Arranged,Postgraduate,163744,Hindu,Rural,High,0,No,10433.95736
+8,31,Arranged,No Education,174489,Jain,Urban,High,4,No,10940.87413
+34,29,Arranged,Graduate,57413,Jain,Rural,High,1,No,4771.90833
+35,21,Love,Graduate,70066,Muslim,Rural,High,4,No,5536.857251
+32,29,Arranged,Secondary,195285,Sikh,Urban,Moderate,2,Yes,11900.13571
+24,27,Arranged,Graduate,55971,Sikh,Rural,Low,0,No,4682.146973
+14,24,Love,No Education,163353,Other,Urban,Low,2,Yes,10415.35482
+32,20,Arranged,Secondary,118978,Hindu,Rural,Low,0,Yes,8220.923171
+16,31,Love,Primary,164163,Muslim,Rural,Moderate,4,Yes,10453.87954
+4,27,Love,Graduate,55494,Hindu,Urban,Low,3,No,4652.326136
+37,33,Arranged,Secondary,108864,Other,Rural,Moderate,1,No,7693.447383
+21,33,Arranged,No Education,154682,Christian,Rural,Moderate,4,No,9999.849108
+14,27,Love,Postgraduate,137151,Jain,Urban,Moderate,0,No,9141.125988
+31,30,Arranged,Postgraduate,100386,Hindu,Rural,Low,0,Yes,7241.650136
+18,23,Love,No Education,182823,Jain,Rural,Low,0,Yes,11328.60232
+7,29,Love,No Education,91126,Muslim,Urban,Low,0,Yes,6736.946778
+10,26,Love,Postgraduate,191504,Christian,Urban,High,1,Yes,11727.73586
+7,30,Arranged,Secondary,167023,Muslim,Rural,Moderate,2,No,10589.52161
+33,21,Love,Postgraduate,85863,Christian,Rural,High,3,No,6444.320321
+23,28,Arranged,No Education,83291,Christian,Rural,Moderate,1,No,6299.668291
+21,28,Arranged,Graduate,130659,Jain,Urban,Low,0,Yes,8816.173717
+19,21,Arranged,Primary,195944,Muslim,Rural,Moderate,1,Yes,11930.09669
+19,18,Arranged,Graduate,12235,Muslim,Rural,Moderate,4,No,1504.334146
+36,24,Love,Graduate,87733,Hindu,Rural,High,0,Yes,6548.801178
+29,23,Arranged,No Education,67712,Muslim,Rural,Moderate,3,Yes,5397.392313
+18,32,Love,Postgraduate,157545,Hindu,Rural,Low,0,Yes,10137.67936
+2,28,Love,Secondary,130849,Sikh,Rural,Moderate,3,Yes,8825.741354
+1,32,Arranged,Graduate,84823,Sikh,Urban,Moderate,3,No,6385.963837
+5,33,Love,Postgraduate,109215,Sikh,Urban,Moderate,2,No,7711.955676
+20,24,Love,Secondary,37230,Other,Rural,High,2,No,3453.426061
+11,27,Arranged,Graduate,89573,Muslim,Rural,Moderate,1,No,6651.055814
+2,29,Love,Secondary,45644,Other,Urban,Moderate,1,No,4020.834218
+3,31,Love,Postgraduate,184736,Muslim,Urban,High,3,No,11416.96357
+23,22,Love,Primary,50203,Hindu,Urban,High,0,Yes,4317.013099
+12,22,Love,Postgraduate,71677,Other,Rural,High,4,No,5631.617147
+20,20,Arranged,No Education,161497,Other,Rural,High,4,Yes,10326.89755
+5,22,Love,Secondary,128246,Other,Rural,Low,0,No,8694.355424
+37,34,Love,Primary,89817,Christian,Rural,Low,0,No,6664.575456
+38,29,Love,Secondary,74806,Hindu,Urban,Moderate,2,No,5814.140375
+30,26,Love,Secondary,47814,Sikh,Urban,Low,4,No,4162.702525
+9,18,Arranged,Graduate,75219,Hindu,Urban,Moderate,3,No,5838.085659
+34,21,Love,No Education,185718,Christian,Urban,Low,1,No,11462.23181
+35,27,Arranged,Secondary,175956,Muslim,Rural,High,2,No,11009.45923
+22,24,Love,Postgraduate,100345,Hindu,Rural,High,4,No,7239.442256
+24,18,Arranged,Postgraduate,105088,Other,Urban,Low,0,No,7493.367573
+17,34,Arranged,Graduate,74322,Sikh,Urban,Low,4,Yes,5786.035861
+10,19,Arranged,No Education,26650,Sikh,Urban,Moderate,3,No,2690.543681
+30,28,Arranged,No Education,99242,Muslim,Urban,Moderate,2,No,7179.958626
+23,26,Arranged,Postgraduate,145262,Hindu,Urban,Moderate,0,Yes,9541.689673
+32,24,Love,Primary,43196,Christian,Rural,High,3,No,3858.718495
+17,34,Love,Graduate,175521,Muslim,Rural,High,1,Yes,10989.13732
+17,34,Love,Graduate,175733,Hindu,Urban,High,2,Yes,10999.04293
+14,19,Arranged,Postgraduate,34709,Jain,Urban,High,3,Yes,3277.291016
+9,23,Love,Postgraduate,85428,Sikh,Urban,Moderate,3,No,6419.933539
+2,31,Arranged,Primary,14943,Christian,Rural,High,0,Yes,1746.640951
+25,23,Arranged,Primary,179312,Other,Rural,High,1,Yes,11165.81626
+39,19,Love,No Education,181832,Christian,Rural,High,3,No,11282.73598
+9,18,Love,Graduate,26042,Other,Urban,High,2,No,2644.575851
+22,27,Arranged,Graduate,48894,Christian,Rural,Low,3,No,4232.698607
+4,22,Arranged,Postgraduate,142941,Sikh,Urban,Moderate,4,Yes,9427.659728
+26,19,Love,No Education,197150,Other,Rural,Moderate,2,No,11984.86055
+29,33,Love,Graduate,61759,Hindu,Rural,High,2,Yes,5039.058567
+34,19,Love,No Education,110973,Other,Rural,Low,3,No,7804.42958
+23,27,Love,No Education,49306,Muslim,Urban,Moderate,0,Yes,4259.297158
+37,19,Arranged,Postgraduate,113369,Hindu,Urban,Moderate,2,No,7929.867596
+11,33,Love,No Education,191443,Muslim,Rural,High,4,No,11724.94745
+6,33,Love,Primary,156990,Christian,Urban,High,0,No,10111.0106
+18,24,Love,Primary,33379,Hindu,Urban,Moderate,0,No,3183.065942
+21,29,Arranged,Secondary,125667,Christian,Urban,Moderate,0,No,8563.511998
+36,32,Arranged,Postgraduate,139034,Jain,Urban,Low,2,No,9234.642084
+38,25,Arranged,Secondary,149923,Christian,Urban,Moderate,0,No,9769.298921
+34,23,Arranged,Primary,122626,Christian,Urban,Moderate,3,Yes,8408.3505
+17,27,Love,Secondary,181819,Muslim,Urban,High,0,Yes,11282.13389
+37,20,Arranged,Postgraduate,130180,Other,Rural,Moderate,4,No,8792.037519
+25,34,Love,Postgraduate,57349,Jain,Urban,High,1,No,4767.936693
+38,24,Love,No Education,192428,Christian,Urban,Moderate,4,No,11769.94601
+12,21,Love,Graduate,150817,Christian,Rural,Moderate,2,Yes,9812.748818
+23,31,Love,No Education,10730,Jain,Rural,Moderate,0,No,1363.832895
+22,32,Arranged,Postgraduate,149993,Jain,Rural,Low,0,No,9772.703406
+21,25,Arranged,Primary,24023,Hindu,Rural,High,3,No,2489.92386
+27,32,Arranged,Primary,181421,Muslim,Urban,Low,0,Yes,11263.69513
+31,31,Love,No Education,131796,Jain,Rural,Moderate,4,No,8873.376046
+6,26,Love,Postgraduate,86533,Jain,Rural,Low,2,Yes,6481.820369
+27,25,Love,Primary,88286,Sikh,Urban,High,1,No,6579.58983
+34,34,Love,Postgraduate,46979,Other,Urban,Moderate,0,No,4108.310042
+12,19,Love,Primary,27837,Jain,Urban,Low,1,No,2779.529007
+7,20,Arranged,Postgraduate,151069,Muslim,Rural,Low,0,No,9824.984623
+10,25,Love,Secondary,109975,Other,Urban,High,2,No,7751.979006
+17,29,Arranged,Postgraduate,181111,Other,Rural,Low,4,No,11249.32617
+26,18,Love,Postgraduate,25923,Christian,Urban,High,2,No,2635.547154
+21,27,Love,No Education,13876,Christian,Urban,Moderate,1,No,1652.620023
+28,20,Arranged,Secondary,65973,Christian,Rural,Moderate,0,No,5293.573072
+2,23,Arranged,Graduate,138959,Christian,Urban,Low,1,Yes,9230.923502
+1,24,Love,No Education,199795,Sikh,Urban,Moderate,4,No,12104.67224
+36,28,Love,Graduate,47422,Jain,Urban,Moderate,2,No,4137.197638
+26,22,Love,Primary,56413,Christian,Urban,Low,1,No,4709.722196
+29,28,Love,Graduate,107484,Hindu,Urban,Moderate,1,No,7620.532331
+21,29,Arranged,Postgraduate,138913,Christian,Rural,Low,4,No,9228.64252
+11,27,Love,Graduate,33756,Jain,Rural,High,0,No,3209.870032
+11,25,Arranged,No Education,76576,Christian,Urban,High,1,No,5916.529572
+36,26,Love,No Education,123248,Sikh,Rural,High,4,No,8440.165597
+39,21,Arranged,Graduate,15304,Muslim,Rural,Low,0,Yes,1778.06129
+35,22,Arranged,No Education,35341,Muslim,Rural,Low,0,No,3321.743415
+34,25,Love,No Education,140830,Jain,Urban,Moderate,2,No,9323.538524
+24,26,Arranged,Graduate,153082,Muslim,Urban,Moderate,4,No,9922.540462
+22,32,Love,Secondary,132039,Muslim,Urban,Moderate,0,No,8885.585081
+5,32,Arranged,Secondary,196830,Hindu,Rural,Moderate,2,Yes,11970.33781
+33,33,Love,Primary,167730,Jain,Rural,Moderate,3,No,10622.96159
+36,31,Arranged,No Education,185074,Jain,Urban,Low,4,No,11432.55157
+20,25,Love,Graduate,137447,Muslim,Urban,Low,3,No,9155.847812
+19,27,Love,No Education,104485,Muslim,Rural,High,0,No,7461.248728
+35,23,Arranged,Postgraduate,27092,Muslim,Rural,High,4,No,2723.794118
+17,29,Arranged,No Education,136562,Other,Urban,High,2,No,9111.807544
+34,19,Arranged,No Education,8729,Sikh,Rural,High,0,No,1168.943857
+9,24,Arranged,Secondary,142046,Christian,Rural,Low,4,No,9383.56346
+26,33,Love,Graduate,123222,Sikh,Rural,Low,4,No,8438.836522
+2,20,Arranged,No Education,90216,Jain,Rural,Low,3,No,6686.663342
+9,30,Love,Secondary,88860,Hindu,Rural,Moderate,0,No,6611.495973
+9,20,Arranged,Primary,101870,Christian,Rural,Moderate,2,Yes,7321.411553
+17,28,Love,Secondary,26398,Hindu,Rural,High,2,No,2671.523854
+1,25,Love,Secondary,39650,Other,Urban,Moderate,0,No,3619.677107
+25,23,Love,Secondary,157364,Jain,Urban,Low,0,No,10128.98461
+25,18,Love,No Education,108889,Other,Rural,High,1,No,7694.766138
+39,18,Arranged,No Education,8159,Jain,Rural,High,3,No,1111.425133
+35,25,Arranged,Primary,103162,Hindu,Rural,Moderate,0,Yes,7390.613657
+3,22,Love,Postgraduate,198838,Hindu,Urban,High,0,Yes,12061.36934
+37,33,Arranged,Postgraduate,107834,Hindu,Urban,Moderate,1,No,7639.047643
+30,28,Arranged,Postgraduate,153137,Jain,Rural,Moderate,1,No,9925.201338
+38,22,Love,Primary,26638,Muslim,Urban,High,4,No,2689.639013
+34,21,Arranged,Postgraduate,6073,Hindu,Rural,Moderate,2,No,891.3493325
+12,23,Arranged,Postgraduate,182583,Other,Rural,Moderate,3,Yes,11317.50023
+19,31,Arranged,Secondary,34320,Christian,Rural,Moderate,4,No,3249.828255
+37,26,Love,No Education,39924,Jain,Rural,Moderate,0,No,3638.335856
